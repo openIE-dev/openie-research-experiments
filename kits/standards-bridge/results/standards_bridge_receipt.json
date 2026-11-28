@@ -1,7 +1,7 @@
 {
   "body": {
     "domain_context": "openie.kit.standards_bridge.receipt.v1",
-    "issued_utc": "2026-11-28T09:05:40Z",
+    "issued_utc": "2026-11-28T11:30:31Z",
     "kit_id": "kits/standards-bridge",
     "payload": {
       "circt_verilog_equivalence_summary": {
@@ -22,7 +22,7 @@
           "os_kernel": "Linux 7.0.0-43-generic x86_64",
           "python_version": "3.15.0",
           "ram_gib": 122.83,
-          "recorded_utc": "2026-11-28T09:05:40Z"
+          "recorded_utc": "2026-11-28T11:30:31Z"
         },
         "kit_id": "kits/standards-bridge",
         "license": "Apache-2.0",
@@ -64,57 +64,57 @@
           "cose_flatbuf_bench": {
             "codecs": {
               "compact_wai1_64b_header_signed": {
-                "decode_verify_us_per_receipt": 56.018,
+                "decode_verify_us_per_receipt": 70.84,
                 "ed25519_signature_bytes": 64,
-                "encode_us_per_receipt": 20.753,
+                "encode_us_per_receipt": 27.839,
                 "est_j": null,
                 "evidence_class": "reported_j",
                 "fixed_header_core_bytes": 64,
                 "measured_j": null,
-                "pkg_reported_j_total": 83.638726,
-                "pkg_reported_uj_per_receipt": 8363.873,
+                "pkg_reported_j_total": 122.557718,
+                "pkg_reported_uj_per_receipt": 12255.772,
                 "receipts_benchmarked": 10000,
                 "roundtrip_mismatches": 0,
-                "roundtrip_us_per_receipt": 76.771,
+                "roundtrip_us_per_receipt": 98.68,
                 "wire_bytes_per_receipt": 128.0
               },
               "cose_sign1_flatbuf_zerocopy": {
-                "decode_verify_us_per_receipt": 59.152,
-                "encode_us_per_receipt": 23.981,
+                "decode_verify_us_per_receipt": 83.338,
+                "encode_us_per_receipt": 34.133,
                 "est_j": null,
                 "evidence_class": "reported_j",
                 "measured_j": null,
-                "pkg_reported_j_total": 87.467065,
-                "pkg_reported_uj_per_receipt": 8746.707,
+                "pkg_reported_j_total": 153.62087,
+                "pkg_reported_uj_per_receipt": 15362.087,
                 "receipts_benchmarked": 10000,
                 "roundtrip_mismatches": 0,
-                "roundtrip_us_per_receipt": 83.134,
+                "roundtrip_us_per_receipt": 117.471,
                 "wire_bytes_per_receipt": 161.0
               },
               "ietf_rfc9052_cose_sign1_cbor": {
-                "decode_verify_us_per_receipt": 60.209,
-                "encode_us_per_receipt": 25.98,
+                "decode_verify_us_per_receipt": 91.49,
+                "encode_us_per_receipt": 45.418,
                 "est_j": null,
                 "evidence_class": "reported_j",
                 "measured_j": null,
-                "pkg_reported_j_total": 79.389281,
-                "pkg_reported_uj_per_receipt": 7938.928,
+                "pkg_reported_j_total": 181.751954,
+                "pkg_reported_uj_per_receipt": 18175.195,
                 "receipts_benchmarked": 10000,
                 "roundtrip_mismatches": 0,
-                "roundtrip_us_per_receipt": 86.189,
+                "roundtrip_us_per_receipt": 136.909,
                 "wire_bytes_per_receipt": 144.7
               },
               "utf8_json_signed": {
-                "decode_verify_us_per_receipt": 59.89,
-                "encode_us_per_receipt": 26.568,
+                "decode_verify_us_per_receipt": 88.515,
+                "encode_us_per_receipt": 39.92,
                 "est_j": null,
                 "evidence_class": "reported_j",
                 "measured_j": null,
-                "pkg_reported_j_total": 79.253775,
-                "pkg_reported_uj_per_receipt": 7925.377,
+                "pkg_reported_j_total": 164.85941,
+                "pkg_reported_uj_per_receipt": 16485.941,
                 "receipts_benchmarked": 10000,
                 "roundtrip_mismatches": 0,
-                "roundtrip_us_per_receipt": 86.458,
+                "roundtrip_us_per_receipt": 128.435,
                 "wire_bytes_per_receipt": 371.6
               }
             },
@@ -125,9 +125,9 @@
             },
             "ed25519_backend": "openssl_libcrypto_evp_ed25519",
             "flatbuf_80b_framing_only_10k": {
-              "encode_plus_zerocopy_read_us_per_receipt": 0.6472,
+              "encode_plus_zerocopy_read_us_per_receipt": 1.2395,
               "evidence_class": "reported_j",
-              "pkg_reported_j_total": 0.553469,
+              "pkg_reported_j_total": 1.612633,
               "receipts": 10000,
               "table_bytes": 80
             },
@@ -154,7 +154,7 @@
             "semconv_sha256": "3732052aa2d9eb2a14dfba3a8583e02ccdb8744383db99432e8a9e169301b936",
             "unit_tests_passed": 2,
             "unit_tests_run": 2,
-            "validation_wall_us": 6895.76
+            "validation_wall_us": 12038.39
           },
           "wasm_fuel_calibration": {
             "architectural_finding": "Identical Wasm instruction fuel (1.000000x exact fuel parity) yields multi-x divergence in physical CPU/memory `reported_j` when striding 64 MiB linear memory vs L1 registers \u2014 confirming Wasm fuel is an ideal deterministic termination sandbox, not an energy meter.",
@@ -162,30 +162,30 @@
             "module": "wasm/wasm_fuel_calibration.py",
             "steady_state_in_process_wasm": {
               "arena_mib": 64,
-              "dram_64mib_median_pkg_reported_j": 8.043687,
-              "dram_64mib_median_wall_ms": 84.127,
+              "dram_64mib_median_pkg_reported_j": 5.817575,
+              "dram_64mib_median_wall_ms": 84.624,
               "engine": "node v22.22.1 WebAssembly.Instance",
               "est_j": null,
               "evidence_class": "reported_j",
-              "joule_ratio_dram_over_l1_at_equal_fuel": 9.802,
-              "l1_alu_median_pkg_reported_j": 0.820636,
-              "l1_alu_median_wall_ms": 8.239,
+              "joule_ratio_dram_over_l1_at_equal_fuel": 9.237,
+              "l1_alu_median_pkg_reported_j": 0.629815,
+              "l1_alu_median_wall_ms": 8.33,
               "measured_j": null,
               "ops_per_call": 10000000,
               "pre_touched_4kib_pages": 16384,
               "reps_per_trial": 3,
               "trials": 7,
-              "wall_time_ratio_dram_over_l1": 10.211
+              "wall_time_ratio_dram_over_l1": 10.159
             },
             "wasm_binary_bytes": 350,
             "wasm_compiler": "wat2wasm",
             "wasmtime_deterministic_fuel_proof": {
-              "cli_dram_median_pkg_reported_j": 14.002923,
-              "cli_dram_median_wall_ms": 146.578,
-              "cli_joule_ratio_dram_over_l1": 10.36,
-              "cli_l1_median_pkg_reported_j": 1.351675,
-              "cli_l1_median_wall_ms": 12.859,
-              "cli_wall_ratio_dram_over_l1": 11.399,
+              "cli_dram_median_pkg_reported_j": 10.472648,
+              "cli_dram_median_wall_ms": 153.408,
+              "cli_joule_ratio_dram_over_l1": 11.491,
+              "cli_l1_median_pkg_reported_j": 0.91139,
+              "cli_l1_median_wall_ms": 13.222,
+              "cli_wall_ratio_dram_over_l1": 11.602,
               "dram_64mib_exact_fuel": 330000004,
               "dram_return_i32": -1499736464,
               "engine": "wasmtime 50.0.1 (c307ec81d 2026-10-29)",
@@ -196,6 +196,121 @@
               "trap_verified_at_fuel_minus_1": 330000003
             },
             "wat_source": "wasm/fuel_kernels.wat"
+          },
+          "wasm_gate_m3": {
+            "cases": {
+              "runaway_loop_fuel_trap": {
+                "exact_fuel_consumed_at_trap": 10000,
+                "fuel_cap": 10000,
+                "passed": true,
+                "remaining_fuel_after_trap": 0,
+                "trap_latency_us": 1.543,
+                "verdict": "FUEL_EXHAUSTED_REFUSE",
+                "wasmtime_cli_crosscheck": {
+                  "cli_engine": "wasmtime 50.0.1 (c307ec81d 2026-10-29)",
+                  "cli_trap_wall_us": 8281.35,
+                  "fuel_cap": 10000,
+                  "oob_trapped": true,
+                  "runaway_trapped": true
+                }
+              },
+              "tampered_wasm_digest_refuse": {
+                "bit_flipped_offset": 1881,
+                "fuel_executed": 0,
+                "passed": true,
+                "rejected_before_wasm_instantiation": true,
+                "rejection_latency_us": 1337.881,
+                "tampered_blake3": "cbcd4f5831d976a03060dfced20424a8e9c959b497c9ecbc4b53daf939aab7c1",
+                "tampered_sha256": "772e26d8bffe8fbbf296ef8781af7c8e7bd69259c5fbd9834de919789c85347b",
+                "verdict": "DIGEST_MISMATCH_REFUSE"
+              },
+              "undeclared_unit_unreachable": {
+                "host_linear_memory_sentinel_u0_found": false,
+                "host_linear_memory_sentinel_u7_found": false,
+                "linear_memory_bytes_inspected": 65536,
+                "oob_read_at_65536_trapped": true,
+                "passed": true,
+                "repo_total_units": 10,
+                "sandbox_64kib_scan_u0_hits": 0,
+                "sandbox_64kib_scan_u7_hits": 0,
+                "sentinel_units_tested": [
+                  0,
+                  7
+                ],
+                "undeclared_bytes_serialized": 0,
+                "undeclared_unit_ids": [
+                  0,
+                  1,
+                  3,
+                  4,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "verdict": "SCOPE_ENFORCED_BY_CONSTRUCTION"
+              },
+              "valid_scoped_admit": {
+                "cose_sign1_ed25519_verified": true,
+                "cose_sign1_receipt_bytes": 161,
+                "declared_scope_units": [
+                  2,
+                  5
+                ],
+                "est_j": null,
+                "evidence_class": "reported_j",
+                "exact_fuel_consumed": 20791,
+                "fuel_cap": 50000,
+                "fuel_minus_1_trapped": true,
+                "gate_commitment_blake3": "a5d10bb00df2d96775a7add0ed9d805cc864d2930df452105d119f7e302affc1",
+                "instantiate_plus_check_median_us": 10.641,
+                "measured_j": null,
+                "otlp_span_exported": true,
+                "passed": true,
+                "pkg_reported_j_per_admit": 0.000777792,
+                "pkg_reported_uj_per_admit": 777.792,
+                "poisoned_slice_refused": true,
+                "serialized_slice_blake3": "d65b01b23f4d75cd0acea8e0180ce3de5f7d95d5ee979a91f87914fff08fa3a2",
+                "serialized_slice_bytes": 303,
+                "verdict": "ADMIT",
+                "warm_slice_write_plus_check_median_us": 1.035
+              }
+            },
+            "milestone": "rce-vc M3 (`rcevc-gate` on Wasmtime \u2014 zero-WASI slice-isolated admission gate)",
+            "module": "wasm_gate_m3/run_wasm_gate_m3.py",
+            "primary_engine": "wasmtime 50.0.1 (rust-sdk cranelift zero-wasi)",
+            "repository_dag": {
+              "declared_scope_units": [
+                2,
+                5
+              ],
+              "serialized_slice_bytes": 303,
+              "total_repo_utf8_bytes": 796,
+              "total_units": 10,
+              "undeclared_repo_bytes_exposed_to_wasm": 0
+            },
+            "security_invariants_passed": 4,
+            "security_invariants_total": 4,
+            "wasm_checker": {
+              "exports": [
+                "memory",
+                "adversarial_oob_read",
+                "adversarial_scan_u64",
+                "check_declared_slice",
+                "runaway_nonterminating_check",
+                "slice_arena_cap",
+                "slice_arena_ptr"
+              ],
+              "file": "wasm_gate_m3/slice_checker_m3.wasm",
+              "memory_pages_64kib": 1,
+              "pinned_blake3": "9052890e0dba3a23ff2c4282a6a97fed14d129022238a27f1dee4fc9c003efb1",
+              "pinned_sha256": "a0cad4dca131437d4a400d17db4ec0b384021d0fb8fbd7480f4eb2fb3c5368df",
+              "rust_source": "wasm_gate_m3/checker/src/lib.rs",
+              "target": "wasm32-unknown-unknown (#![no_std])",
+              "wasi_imports": 0,
+              "wasm_bytes": 1882,
+              "zero_ambient_authority": true
+            }
           }
         },
         "provenance_tier": "Signed Provenance \u00b7 Self-Checked",
@@ -208,37 +323,55 @@
         "sample_otlp_spans_exported": 4,
         "semconv_sha256": "3732052aa2d9eb2a14dfba3a8583e02ccdb8744383db99432e8a9e169301b936"
       },
-      "results_blake3": "53e863de467ba4be3f2887be29690610f0c3a719bd8d3cbc0df616506fffe666",
+      "results_blake3": "4be7bf83424cf75710ea3e74e80606824572ca478ed0778f1d866e28c32df5d7",
       "wasm_fuel_vs_joules_summary": {
         "ops_per_kernel": 10000000,
-        "steady_state_dram_64mib_pkg_reported_j": 8.043687,
-        "steady_state_joule_ratio_dram_over_l1": 9.802,
-        "steady_state_l1_pkg_reported_j": 0.820636,
-        "steady_state_wall_ratio_dram_over_l1": 10.211,
-        "wasmtime_cli_joule_ratio_dram_over_l1": 10.36,
+        "steady_state_dram_64mib_pkg_reported_j": 5.817575,
+        "steady_state_joule_ratio_dram_over_l1": 9.237,
+        "steady_state_l1_pkg_reported_j": 0.629815,
+        "steady_state_wall_ratio_dram_over_l1": 10.159,
+        "wasmtime_cli_joule_ratio_dram_over_l1": 11.491,
         "wasmtime_exact_fuel_dram_64mib": 330000004,
         "wasmtime_exact_fuel_l1_alu": 330000004,
         "wasmtime_fuel_ratio": 1.0
       },
+      "wasm_gate_m3_summary": {
+        "declared_scope_units": [
+          2,
+          5
+        ],
+        "exact_fuel_consumed": 20791,
+        "instantiate_plus_check_median_us": 10.641,
+        "pinned_blake3": "9052890e0dba3a23ff2c4282a6a97fed14d129022238a27f1dee4fc9c003efb1",
+        "pinned_sha256": "a0cad4dca131437d4a400d17db4ec0b384021d0fb8fbd7480f4eb2fb3c5368df",
+        "pkg_reported_uj_per_admit": 777.792,
+        "security_invariants_passed": 4,
+        "security_invariants_total": 4,
+        "serialized_slice_bytes": 303,
+        "undeclared_repo_bytes_exposed": 0,
+        "warm_slice_write_plus_check_median_us": 1.035,
+        "wasi_imports": 0,
+        "wasm_bytes": 1882
+      },
       "wire_10k_summary": {
         "cose_sign1_cbor_bytes": 144.7,
-        "cose_sign1_cbor_roundtrip_us": 86.189,
+        "cose_sign1_cbor_roundtrip_us": 136.909,
         "cose_sign1_flatbuf_bytes": 161.0,
-        "cose_sign1_flatbuf_pkg_reported_uj": 8746.707,
-        "cose_sign1_flatbuf_roundtrip_us": 83.134,
+        "cose_sign1_flatbuf_pkg_reported_uj": 15362.087,
+        "cose_sign1_flatbuf_roundtrip_us": 117.471,
         "receipts_benchmarked": 10000,
         "utf8_json_bytes": 371.6,
-        "utf8_json_pkg_reported_uj": 7925.377,
-        "utf8_json_roundtrip_us": 86.458,
+        "utf8_json_pkg_reported_uj": 16485.941,
+        "utf8_json_roundtrip_us": 128.435,
         "wai1_64b_header_signed_bytes": 128.0,
-        "wai1_64b_roundtrip_us": 76.771
+        "wai1_64b_roundtrip_us": 98.68
       }
     },
     "provenance_tier": "Signed Provenance \u00b7 Self-Checked",
     "schema": "openie.signed_provenance_receipt.v1",
     "self_attested_not_third_party_verified": true
   },
-  "body_blake3": "6ee27b1de540199d9dce9c46b452f0b60faf7eb1f403319de01e9e97976fa5c0",
-  "ed25519_public_key_hex": "f0ce1c766c9c93fa61b127fa43ff8a6bf5e5a5e220ce83c345d8c7ea8b67ebf3",
-  "ed25519_signature_hex": "ee694edc433421a4c4a27133659ca9891b2324c2854bd41b46c32ee922c848a5c87ee1c8b6a70cd607245efd7d93674e47fc826148bcac60e938bdfc4b08fd0b"
+  "body_blake3": "8e5a9a432c47b607e18ef8472cf029722d375873c9a3a39344bec6d521de40ee",
+  "ed25519_public_key_hex": "e945137347faf9da06dd03f81f0989ae8492b681515bc7d4a3faf28c53748aeb",
+  "ed25519_signature_hex": "3471c3094cbc0561185aadd40e722b6b2ba9ac620bc538768c374f4c89e79c820a0c9d59b4bc0d912f845469feff48cd9987b5ac67683e842c08ec50e9148102"
 }

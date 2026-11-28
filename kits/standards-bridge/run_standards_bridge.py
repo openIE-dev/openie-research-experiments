@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: Apache-2.0
 """Main Orchestrator & Cryptographic Receipt Sealer for Kit #9 (`kits/standards-bridge/`):
-Executes all 4 zero-lock-in Apache-2.0 standards interop modules:
+Executes all 5 zero-lock-in Apache-2.0 standards interop & sandboxed gate modules:
   1. `otel/otel_joule_span.py` + `otel/semconv_openie_energy.yaml` (OpenTelemetry OTLP/JSON + `OrthogonalityViolationError`)
   2. `wire/cose_flatbuf_bench.py` (IETF RFC 9052 `COSE_Sign1` CBOR + Zero-Copy `FlatBuffers` + `Ed25519`/`BLAKE3` vs UTF-8 JSON & `WAI1` across 10,000 receipts)
   3. `wasm/wasm_fuel_calibration.py` (`wasmtime` `-W fuel` + `node` `WebAssembly.Instance` `10,000,000`-op L1 ALU vs 64 MiB DRAM thrash calibration)
-  4. `circt/emit_circt_hw.py` (LLVM MLIR / CIRCT `hw`+`comb` + IEEE 1364 Verilog + exhaustive `2^N` `Alive2`-style equivalence proof)
+  4. `wasm_gate_m3/run_wasm_gate_m3.py` (`rce-vc` `M3` zero-WASI `#![no_std]` Wasmtime 50.0.1 slice-isolated admission gate across 4 security invariants)
+  5. `circt/emit_circt_hw.py` (LLVM MLIR / CIRCT `hw`+`comb` + IEEE 1364 Verilog + exhaustive `2^N` `Alive2`-style equivalence proof)
 and seals `results/standards_bridge_receipt.json` (`Signed Provenance · Self-Checked`, `BLAKE3` + `Ed25519`).
 """
 
@@ -28,13 +29,14 @@ from pathlib import Path
 from typing import Any
 
 HERE = Path(__file__).resolve().parent
-for sub in (HERE, HERE / "otel", HERE / "wire", HERE / "wasm", HERE / "circt"):
+for sub in (HERE, HERE / "otel", HERE / "wire", HERE / "wasm", HERE / "wasm_gate_m3", HERE / "circt"):
     if str(sub) not in sys.path:
         sys.path.insert(0, str(sub))
 
 from circt.emit_circt_hw import run_circt_lowering_and_proof  # noqa: E402
 from otel.otel_joule_span import run_otel_module  # noqa: E402
 from wasm.wasm_fuel_calibration import run_wasm_fuel_calibration  # noqa: E402
+from wasm_gate_m3.run_wasm_gate_m3 import run_wasm_gate_m3  # noqa: E402
 from wire.cose_flatbuf_bench import (  # noqa: E402
     ed25519_pubkey_pure,
     ed25519_sign_pure,
@@ -248,6 +250,7 @@ def render_results_md(report: dict[str, Any], receipt: dict[str, Any]) -> str:
     otel = report["modules"]["otel_joule_span"]
     wire = report["modules"]["cose_flatbuf_bench"]
     wasm = report["modules"]["wasm_fuel_calibration"]
+    m3 = report["modules"]["wasm_gate_m3"]
     circt = report["modules"]["circt_hw_lowering"]
     wt = wasm.get("wasmtime_deterministic_fuel_proof")
     nd = wasm.get("steady_state_in_process_wasm")
@@ -298,11 +301,33 @@ def render_results_md(report: dict[str, Any], receipt: dict[str, Any]) -> str:
             f"**`{nd['wall_time_ratio_dram_over_l1']}x` wall-time and `{nd['joule_ratio_dram_over_l1_at_equal_fuel']}x` physical `reported_j` divergence at `1.000000x` Wasm instruction fuel!**"
         )
 
+    m3_chk = m3["wasm_checker"]
+    m3_c1 = m3["cases"]["valid_scoped_admit"]
+    m3_c2 = m3["cases"]["undeclared_unit_unreachable"]
+    m3_c3 = m3["cases"]["runaway_loop_fuel_trap"]
+    m3_c4 = m3["cases"]["tampered_wasm_digest_refuse"]
+    m3_uj_str = (
+        f"`{m3_c1['pkg_reported_uj_per_admit']} µJ` (`reported_j`)"
+        if m3_c1["pkg_reported_uj_per_admit"] is not None
+        else "`null` (`unmetered`)"
+    )
+    lines.extend([
+        "",
+        "## 4. `M3` Zero-WASI Slice-Isolated Wasmtime Gate (`wasm_gate_m3/run_wasm_gate_m3.py`)",
+        "",
+        f"- **Checker Binary (`{m3_chk['file']}`):** `{m3_chk['wasm_bytes']} B` (`{m3_chk['target']}`, WASI/host imports = **`{m3_chk['wasi_imports']}`**, `BLAKE3 = {m3_chk['pinned_blake3'][:16]}...`, `SHA-256 = {m3_chk['pinned_sha256'][:16]}...`)",
+        f"- **Engine & Security Invariants:** `{m3['primary_engine']}` — **`{m3['security_invariants_passed']} / {m3['security_invariants_total']}`** invariants passed across the `10`-unit repository DAG (declared scope `S = {{unit_2, unit_5}}`, `{m3_c1['serialized_slice_bytes']} B` serialized slice):",
+        f"  1. **`valid_scoped_admit` (`{m3_c1['verdict']}`):** exact Wasmtime fuel consumed = **`{m3_c1['exact_fuel_consumed']}`** / `{m3_c1['fuel_cap']}` (`fuel - 1` trap verified = `{m3_c1['fuel_minus_1_trapped']}`), fresh instantiate + check median = **`{m3_c1['instantiate_plus_check_median_us']} µs`** (warm slice check = `{m3_c1['warm_slice_write_plus_check_median_us']} µs`), RAPL energy = {m3_uj_str}, `COSE_Sign1` (`{m3_c1['cose_sign1_receipt_bytes']} B` `Ed25519+BLAKE3`) + `OTLP/JSON` span exported.",
+        f"  2. **`undeclared_unit_unreachable` (`{m3_c2['verdict']}`):** `{m3_c2['undeclared_bytes_serialized']} B` of undeclared units (`unit_0`, `unit_7` sentinels + 6 sibling units) serialized; `{m3_c2['linear_memory_bytes_inspected']} B` linear memory host + in-sandbox scan hits = **`0`** (`oob_read(65536)` trapped = `{m3_c2['oob_read_at_65536_trapped']}`).",
+        f"  3. **`runaway_loop_fuel_trap` (`{m3_c3['verdict']}`):** non-terminating loop trapped deterministically at exact ceiling **`{m3_c3['exact_fuel_consumed_at_trap']} / {m3_c3['fuel_cap']}`** fuel (`{m3_c3['trap_latency_us']} µs`).",
+        f"  4. **`tampered_wasm_digest_refuse` (`{m3_c4['verdict']}`):** 1-bit flipped `.wasm` binary rejected *before* Wasm instantiation (`fuel_executed = {m3_c4['fuel_executed']}`, `{m3_c4['rejection_latency_us']} µs`).",
+    ])
+
     tv = circt["translation_validation"]
     eda = circt["hardware_eda_verification"]
     lines.extend([
         "",
-        "## 4. LLVM MLIR / CIRCT (`hw` + `comb`) & IEEE 1364 Verilog `2^N` Equivalence Proof",
+        "## 5. LLVM MLIR / CIRCT (`hw` + `comb`) & IEEE 1364 Verilog `2^N` Equivalence Proof",
         "",
         f"- **Exhaustive `2^6 = 64` LUT6 Minterms:** `{tv['lut6_mismatches']} / {tv['lut6_exhaustive_vectors']}` mismatches (`High-Level Spec == CIRCT comb SSA IR == IEEE 1364 Verilog`)",
         f"- **Composed 2-Stage `2^10 = 1,024` Cone:** `{tv['composed_10input_mismatches']} / {tv['composed_10input_cone_vectors']}` mismatches",
@@ -320,6 +345,7 @@ def run_all(quick: bool = False, write_outputs: bool = True, out_dir: Path | Non
     otel_res = run_otel_module(out_dir=artifact_dir)
     wire_res = run_cose_flatbuf_benchmark(n_receipts=1_000 if quick else 10_000)
     wasm_res = run_wasm_fuel_calibration(trials=3 if quick else 7, reps_per_trial=1 if quick else 3)
+    m3_res = run_wasm_gate_m3(quick=quick, out_dir=artifact_dir)
     circt_res = run_circt_lowering_and_proof(out_dir=artifact_dir)
     host = sanitized_host_info()
 
@@ -337,6 +363,7 @@ def run_all(quick: bool = False, write_outputs: bool = True, out_dir: Path | Non
             "otel_joule_span": otel_res,
             "cose_flatbuf_bench": wire_res,
             "wasm_fuel_calibration": wasm_res,
+            "wasm_gate_m3": m3_res,
             "circt_hw_lowering": circt_res,
         },
     }
@@ -384,6 +411,21 @@ def run_all(quick: bool = False, write_outputs: bool = True, out_dir: Path | Non
             "steady_state_joule_ratio_dram_over_l1": nd.get("joule_ratio_dram_over_l1_at_equal_fuel"),
             "steady_state_l1_pkg_reported_j": nd.get("l1_alu_median_pkg_reported_j"),
             "steady_state_dram_64mib_pkg_reported_j": nd.get("dram_64mib_median_pkg_reported_j"),
+        },
+        "wasm_gate_m3_summary": {
+            "wasm_bytes": m3_res["wasm_checker"]["wasm_bytes"],
+            "wasi_imports": m3_res["wasm_checker"]["wasi_imports"],
+            "pinned_blake3": m3_res["wasm_checker"]["pinned_blake3"],
+            "pinned_sha256": m3_res["wasm_checker"]["pinned_sha256"],
+            "declared_scope_units": m3_res["repository_dag"]["declared_scope_units"],
+            "serialized_slice_bytes": m3_res["repository_dag"]["serialized_slice_bytes"],
+            "undeclared_repo_bytes_exposed": m3_res["repository_dag"]["undeclared_repo_bytes_exposed_to_wasm"],
+            "exact_fuel_consumed": m3_res["cases"]["valid_scoped_admit"]["exact_fuel_consumed"],
+            "instantiate_plus_check_median_us": m3_res["cases"]["valid_scoped_admit"]["instantiate_plus_check_median_us"],
+            "warm_slice_write_plus_check_median_us": m3_res["cases"]["valid_scoped_admit"]["warm_slice_write_plus_check_median_us"],
+            "pkg_reported_uj_per_admit": m3_res["cases"]["valid_scoped_admit"]["pkg_reported_uj_per_admit"],
+            "security_invariants_passed": m3_res["security_invariants_passed"],
+            "security_invariants_total": m3_res["security_invariants_total"],
         },
         "circt_verilog_equivalence_summary": {
             "lut6_exhaustive_vectors": circt_res["translation_validation"]["lut6_exhaustive_vectors"],
@@ -440,6 +482,13 @@ def main() -> None:
         f"  Wasm (10M ops): exact fuel ratio = {p['wasm_fuel_vs_joules_summary']['wasmtime_fuel_ratio']}x, "
         f"steady-state wall ratio = {p['wasm_fuel_vs_joules_summary']['steady_state_wall_ratio_dram_over_l1']}x, "
         f"RAPL reported_j ratio = {p['wasm_fuel_vs_joules_summary']['steady_state_joule_ratio_dram_over_l1']}x"
+    )
+    print(
+        f"  M3 Wasm Gate: {p['wasm_gate_m3_summary']['security_invariants_passed']}/{p['wasm_gate_m3_summary']['security_invariants_total']} invariants, "
+        f"wasm={p['wasm_gate_m3_summary']['wasm_bytes']}B (wasi_imports={p['wasm_gate_m3_summary']['wasi_imports']}), "
+        f"fuel={p['wasm_gate_m3_summary']['exact_fuel_consumed']}, "
+        f"latency={p['wasm_gate_m3_summary']['instantiate_plus_check_median_us']}us, "
+        f"reported_uj={p['wasm_gate_m3_summary']['pkg_reported_uj_per_admit']}"
     )
     print(
         f"  CIRCT + Verilog: {p['circt_verilog_equivalence_summary']['lut6_mismatches']}/64 LUT6 & "

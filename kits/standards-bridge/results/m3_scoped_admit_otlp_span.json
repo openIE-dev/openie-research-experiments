@@ -1,0 +1,94 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "openie-rcevc-wasm-gate-m3"
+            }
+          },
+          {
+            "key": "service.version",
+            "value": {
+              "stringValue": "1.0.0"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "python"
+            }
+          },
+          {
+            "key": "openie.semconv.schema",
+            "value": {
+              "stringValue": "semconv_openie_energy.v1"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "openie.otel.joule_exporter",
+            "version": "1.0.0"
+          },
+          "spans": [
+            {
+              "attributes": [
+                {
+                  "key": "openie.energy.evidence_class",
+                  "value": {
+                    "stringValue": "reported_j"
+                  }
+                },
+                {
+                  "key": "openie.energy.reported_j",
+                  "value": {
+                    "doubleValue": 0.000777792
+                  }
+                },
+                {
+                  "key": "openie.energy.sensor_domain",
+                  "value": {
+                    "stringValue": "intel-rapl:0:package-0"
+                  }
+                },
+                {
+                  "key": "openie.gate.blake3",
+                  "value": {
+                    "stringValue": "a5d10bb00df2d96775a7add0ed9d805cc864d2930df452105d119f7e302affc1"
+                  }
+                },
+                {
+                  "key": "openie.gate.verdict",
+                  "value": {
+                    "stringValue": "ADMIT"
+                  }
+                },
+                {
+                  "key": "openie.provenance.tier",
+                  "value": {
+                    "stringValue": "Signed Provenance \u00b7 Self-Checked"
+                  }
+                }
+              ],
+              "endTimeUnixNano": "1795852800000010641",
+              "kind": 1,
+              "name": "openie.rcevc.wasm_gate_m3.admit",
+              "parentSpanId": "",
+              "spanId": "6770fd72a94be60e",
+              "startTimeUnixNano": "1795852800000000000",
+              "status": {
+                "code": 1
+              },
+              "traceId": "2913d84e33d1dcfc5e65d9faf7fd0599"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

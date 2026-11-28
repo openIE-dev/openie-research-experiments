@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: Apache-2.0
+[package]
+name = "rcevc_wasm_gate_m3_host"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "M3 Wasmtime 50.0.1 zero-WASI slice-isolated admission gate host harness"
+
+[dependencies]
+wasmtime = { version = "=50.0.1", default-features = false, features = ["cranelift", "runtime"] }

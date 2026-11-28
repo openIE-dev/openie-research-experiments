@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: Apache-2.0
+[package]
+name = "slice_checker_m3"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "M3 zero-WASI #![no_std] WebAssembly slice-isolated repository admission checker"
+
+[lib]
+crate-type = ["cdylib"]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = "symbols"

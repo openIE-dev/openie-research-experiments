@@ -9,7 +9,7 @@ import unittest
 from pathlib import Path
 
 KIT_ROOT = Path(__file__).resolve().parent.parent
-for sub in (KIT_ROOT, KIT_ROOT / "otel", KIT_ROOT / "wire", KIT_ROOT / "wasm", KIT_ROOT / "circt"):
+for sub in (KIT_ROOT, KIT_ROOT / "otel", KIT_ROOT / "wire", KIT_ROOT / "wasm", KIT_ROOT / "wasm_gate_m3", KIT_ROOT / "circt"):
     if str(sub) not in sys.path:
         sys.path.insert(0, str(sub))
 
@@ -24,6 +24,11 @@ from otel.otel_joule_span import (  # noqa: E402
     sum_spans_single_class,
 )
 from run_standards_bridge import verify_signed_receipt  # noqa: E402
+from wasm_gate_m3.run_wasm_gate_m3 import (  # noqa: E402
+    inspect_wasm_zero_wasi,
+    run_wasm_gate_m3,
+    verify_pinned_wasm_before_instantiation,
+)
 from wire.cose_flatbuf_bench import (  # noqa: E402
     FastEd25519Signer,
     blake3_32,
@@ -73,6 +78,44 @@ class TestStandardsBridge(unittest.TestCase):
         # Single gate mutation must fail translation validation
         bad_tv = translation_validate_exhaustive_lut6(mlir, vlog.replace(" & ", " | ", 1))
         self.assertFalse(bad_tv["bit_exact_proven"])
+
+    def test_wasm_gate_m3_slice_isolation_and_four_invariants(self) -> None:
+        wasm_path = KIT_ROOT / "wasm_gate_m3" / "slice_checker_m3.wasm"
+        self.assertTrue(wasm_path.is_file(), "slice_checker_m3.wasm must exist")
+        wasm_bytes = wasm_path.read_bytes()
+        meta = inspect_wasm_zero_wasi(wasm_bytes)
+        self.assertEqual(meta["wasi_imports"], 0)
+        self.assertTrue(meta["zero_ambient_authority"])
+
+        m3 = run_wasm_gate_m3(quick=True, out_dir=None)
+        self.assertEqual(m3["security_invariants_passed"], 4)
+        self.assertEqual(m3["cases"]["valid_scoped_admit"]["verdict"], "ADMIT")
+        self.assertTrue(m3["cases"]["valid_scoped_admit"]["cose_sign1_ed25519_verified"])
+        self.assertTrue(m3["cases"]["valid_scoped_admit"]["otlp_span_exported"])
+        self.assertEqual(
+            m3["cases"]["undeclared_unit_unreachable"]["verdict"],
+            "SCOPE_ENFORCED_BY_CONSTRUCTION",
+        )
+        self.assertEqual(m3["cases"]["undeclared_unit_unreachable"]["undeclared_bytes_serialized"], 0)
+        self.assertFalse(m3["cases"]["undeclared_unit_unreachable"]["host_linear_memory_sentinel_u0_found"])
+        self.assertFalse(m3["cases"]["undeclared_unit_unreachable"]["host_linear_memory_sentinel_u7_found"])
+        self.assertEqual(m3["cases"]["undeclared_unit_unreachable"]["sandbox_64kib_scan_u0_hits"], 0)
+        self.assertEqual(m3["cases"]["undeclared_unit_unreachable"]["sandbox_64kib_scan_u7_hits"], 0)
+        self.assertTrue(m3["cases"]["undeclared_unit_unreachable"]["oob_read_at_65536_trapped"])
+        self.assertEqual(m3["cases"]["runaway_loop_fuel_trap"]["verdict"], "FUEL_EXHAUSTED_REFUSE")
+        self.assertEqual(m3["cases"]["tampered_wasm_digest_refuse"]["verdict"], "DIGEST_MISMATCH_REFUSE")
+        self.assertTrue(m3["cases"]["tampered_wasm_digest_refuse"]["rejected_before_wasm_instantiation"])
+
+        # Double-check 1-bit flip directly
+        flipped = bytearray(wasm_bytes)
+        flipped[len(flipped) // 2] ^= 0x80
+        ok, verdict, _, _ = verify_pinned_wasm_before_instantiation(
+            bytes(flipped),
+            m3["wasm_checker"]["pinned_blake3"],
+            m3["wasm_checker"]["pinned_sha256"],
+        )
+        self.assertFalse(ok)
+        self.assertEqual(verdict, "DIGEST_MISMATCH_REFUSE")
 
     def test_committed_receipt_if_present(self) -> None:
         rec_path = KIT_ROOT / "results" / "standards_bridge_receipt.json"
