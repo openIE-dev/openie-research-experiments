@@ -1,0 +1,626 @@
+{
+  "schema": "openie.radio_tv_wai1_seam.v1",
+  "captured_utc": "2026-11-30T14:25:00Z",
+  "radio_rss_url": "https://research.openie.dev/radio/rss.xml",
+  "tv_catalog_url": "https://research.openie.dev/tv/",
+  "podcast_episode_count": 19,
+  "podcast_total_duration_sec": 6237,
+  "tv_study_count": 31,
+  "tv_film_count": 155,
+  "episodes": [
+    {
+      "episode": 19,
+      "guid": "openie-radio-ep19-ltcb-cm7-standards-sel4-h56",
+      "title": "Ep. 19: Ep 19 \u00b7 Sub-180 MB enwik9, Zero-Lock-In Standards & 26-PD seL4: MoL-LTCB-CM7, M3 Wasmtime Gates, Horizon H56, and Commons v65",
+      "duration_sec": 524,
+      "enclosure_url": "https://research.openie.dev/media/radio/ep19-ltcb-cm7-standards-sel4-h56.m4a",
+      "enclosure_bytes": 8940341,
+      "opus_24k_bytes": 1677788,
+      "vtt_transcript_url": "https://research.openie.dev/media/radio/captions/ep19-ltcb-cm7-standards-sel4-h56.vtt",
+      "wai1_content_blake3": "95fee52ba1b7fe3891c83ac208295665ecff017a1c05549550682354982afd03"
+    },
+    {
+      "episode": 18,
+      "guid": "openie-radio-ep18-form-jepa-constellation-270",
+      "title": "Ep. 18: Ep 18 \u00b7 FormJEPA, RepoFormJepa & 270/270 Grammars: Non-Collapse World Models, 3-ISA Native Codegen, and 500 Hz MuJoCo Actuator Loops",
+      "duration_sec": 464,
+      "enclosure_url": "https://research.openie.dev/media/radio/ep18-form-jepa-constellation-270.m4a",
+      "enclosure_bytes": 7824783,
+      "opus_24k_bytes": 1485683,
+      "vtt_transcript_url": "https://research.openie.dev/media/radio/captions/ep18-form-jepa-constellation-270.vtt",
+      "wai1_content_blake3": "6864d1e27fb3b82357ba949ea3d0395d823b691d999a31d84890878dd349167d"
+    },
+    {
+      "episode": 17,
+      "guid": "openie-radio-ep17-compiled-agency",
+      "title": "Ep. 17: Ep 17 \u00b7 From Ephemeral Inference to Compiled Agency: The 6 Shots on Goal & Physical Shunt Receipts",
+      "duration_sec": 252,
+      "enclosure_url": "https://research.openie.dev/media/radio/ep17-compiled-agency.m4a",
+      "enclosure_bytes": 4314045,
+      "opus_24k_bytes": 771448,
+      "vtt_transcript_url": "https://research.openie.dev/media/radio/captions/ep17-compiled-agency.vtt",
+      "wai1_content_blake3": "31972470c06913ef37225e43ee5af82292f4eb9448e0e9f8019d61122985f0f2"
+    },
+    {
+      "episode": 16,
+      "guid": "openie-radio-ep16-unsiloeing-planetary-wai-commons",
+      "title": "Ep. 16: Ep 16 \u00b7 Unsiloeing Science: One Canonical WAI1 Artifact Across 50 Languages, Accessibility, & The Commons",
+      "duration_sec": 496,
+      "enclosure_url": "https://research.openie.dev/media/radio/ep16-unsiloeing-planetary-wai-commons.m4a",
+      "enclosure_bytes": 8501990,
+      "opus_24k_bytes": 1519367,
+      "vtt_transcript_url": "https://research.openie.dev/media/radio/captions/ep16-unsiloeing-planetary-wai-commons.vtt",
+      "wai1_content_blake3": "677a59f967a7bee2baf5714b566d2ff1ed21a2b55ceb663010d899949db696b2"
+    },
+    {
+      "episode": 15,
+      "guid": "openie-radio-ep15-codon-lut6-m2-silicon",
+      "title": "Ep. 15: Ep 15 \u00b7 Why 64 Codons Match 6-Input Lookup Tables: Wobble Harmonics, ReTrace, & Fanless M.2 Silicon",
+      "duration_sec": 444,
+      "enclosure_url": "https://research.openie.dev/media/radio/ep15-codon-lut6-m2-silicon.m4a",
+      "enclosure_bytes": 7325107,
+      "opus_24k_bytes": 1353435,
+      "vtt_transcript_url": "https://research.openie.dev/media/radio/captions/ep15-codon-lut6-m2-silicon.vtt",
+      "wai1_content_blake3": "5755b2644eeabedf478391a30b6eb0d85d3536849b4f3cabbf1a96c110a0dd24"
+    },
+    {
+      "episode": 14,
+      "guid": "openie-radio-ep14-database-bitemporal-state-desk",
+      "title": "Ep. 14: OpenIE Database & Data Desk: Sub-Microsecond Memory-Mapped Stores and Hash-Chained Logs",
+      "duration_sec": 255,
+      "enclosure_url": "https://research.openie.dev/media/radio/episodes/ep14-database-bitemporal-state-desk.m4a",
+      "enclosure_bytes": 4347833,
+      "opus_24k_bytes": 783849,
+      "vtt_transcript_url": "https://research.openie.dev/media/radio/captions/ep14-database-bitemporal-state-desk.vtt",
+      "wai1_content_blake3": "25625cce9e1e859128aea9f8a758a0dcfd3a4b19271786ed1a63561eb2ab8c8d"
+    },
+    {
+      "episode": 13,
+      "guid": "openie-radio-ep13-knowledge-six-kernel-desk",
+      "title": "Ep. 13: OpenIE Knowledge Desk: Seven-Axis Time Claims and the Lean 4.36.0 Six-Kernel Audit",
+      "duration_sec": 257,
+      "enclosure_url": "https://research.openie.dev/media/radio/episodes/ep13-knowledge-six-kernel-desk.m4a",
+      "enclosure_bytes": 4286686,
+      "opus_24k_bytes": 781657,
+      "vtt_transcript_url": "https://research.openie.dev/media/radio/captions/ep13-knowledge-six-kernel-desk.vtt",
+      "wai1_content_blake3": "09507fbdde56bf2fef45445384e3b6801d924bfe701aa307687d29b7051c99b2"
+    },
+    {
+      "episode": 12,
+      "guid": "openie-radio-ep12-synthesis-routing-verb-desk",
+      "title": "Ep. 12: OpenIE Synthesis Desk: Why Routing Beats Cold-Start Generation",
+      "duration_sec": 234,
+      "enclosure_url": "https://research.openie.dev/media/radio/episodes/ep12-synthesis-routing-verb-desk.m4a",
+      "enclosure_bytes": 3826254,
+      "opus_24k_bytes": 711880,
+      "vtt_transcript_url": "https://research.openie.dev/media/radio/captions/ep12-synthesis-routing-verb-desk.vtt",
+      "wai1_content_blake3": "8d0e2844b86d35199752ca490b8d5f1566480c321e8cb6871db87cc2a6489934"
+    },
+    {
+      "episode": 11,
+      "guid": "openie-radio-ep11-compute-joule-substrate-desk",
+      "title": "Ep. 11: OpenIE Compute Desk: Physical Shunts, Zero-Clock Wakeups, and Lookup Silicon",
+      "duration_sec": 254,
+      "enclosure_url": "https://research.openie.dev/media/radio/episodes/ep11-compute-joule-substrate-desk.m4a",
+      "enclosure_bytes": 4398465,
+      "opus_24k_bytes": 775898,
+      "vtt_transcript_url": "https://research.openie.dev/media/radio/captions/ep11-compute-joule-substrate-desk.vtt",
+      "wai1_content_blake3": "6bf473f6bc65f6703d8d2e11fff54dc8178b09e03d5b6651b190965a37fd6411"
+    },
+    {
+      "episode": 10,
+      "guid": "openie-radio-ep10-stack-three-altitudes-desk",
+      "title": "Ep. 10: OpenIE Stack Desk: Shannon, von Neumann, and Hurwicz on One Substrate",
+      "duration_sec": 257,
+      "enclosure_url": "https://research.openie.dev/media/radio/episodes/ep10-stack-three-altitudes-desk.m4a",
+      "enclosure_bytes": 4285364,
+      "opus_24k_bytes": 783489,
+      "vtt_transcript_url": "https://research.openie.dev/media/radio/captions/ep10-stack-three-altitudes-desk.vtt",
+      "wai1_content_blake3": "08e2fad7d3a933128f5f9d546025f7f2512e566d7a19f890b75ae5c174d2b43d"
+    },
+    {
+      "episode": 9,
+      "guid": "openie-radio-ep09-avalanche-ratchet-desk",
+      "title": "Ep. 9: OpenIE Avalanche Desk: The Nine Rungs and Crossing the Compilation Threshold",
+      "duration_sec": 271,
+      "enclosure_url": "https://research.openie.dev/media/radio/episodes/ep09-avalanche-ratchet-desk.m4a",
+      "enclosure_bytes": 4506242,
+      "opus_24k_bytes": 825237,
+      "vtt_transcript_url": "https://research.openie.dev/media/radio/captions/ep09-avalanche-ratchet-desk.vtt",
+      "wai1_content_blake3": "c3c67b05de576e3cce2f19501edaf31eaf359088353e6e33a44e3514a8731231"
+    },
+    {
+      "episode": 8,
+      "guid": "openie-radio-ep08-idea-foundry-redteam",
+      "title": "Ep. 8: The Idea Foundry Live \u2014 Pitching, Red-Teaming & Pilot-Testing 6 New Research Topics",
+      "duration_sec": 337,
+      "enclosure_url": "https://research.openie.dev/media/radio/episodes/ep08-idea-foundry-redteam.m4a",
+      "enclosure_bytes": 5742670,
+      "opus_24k_bytes": 1025719,
+      "vtt_transcript_url": "https://research.openie.dev/media/radio/captions/ep08-idea-foundry-redteam.vtt",
+      "wai1_content_blake3": "5a28f30fbe8dc5c35f81c41ab3963321ac482334f6b1bc2a91044ee86ffd737e"
+    },
+    {
+      "episode": 7,
+      "guid": "openie-radio-ep07-time-as-an-index",
+      "title": "Ep. 7: Time as an Index \u2014 Closed Timelike Curves, Hellman T\u00b7M\u00b2 = N\u00b2 & Salted Horizons",
+      "duration_sec": 298,
+      "enclosure_url": "https://research.openie.dev/media/radio/episodes/ep07-time-as-an-index.m4a",
+      "enclosure_bytes": 4942423,
+      "opus_24k_bytes": 906727,
+      "vtt_transcript_url": "https://research.openie.dev/media/radio/captions/ep07-time-as-an-index.vtt",
+      "wai1_content_blake3": "43daab052e4949bb9c7bf3760222ca7bac97abfb167315597f654d6d2d7bea6b"
+    },
+    {
+      "episode": 6,
+      "guid": "openie-radio-ep06-lut6-metabolic-jouleos",
+      "title": "Ep. 6: Downward LUT6 Compilation, MEI-JCP Sovereign Hardware Tags & JouleOS",
+      "duration_sec": 298,
+      "enclosure_url": "https://research.openie.dev/media/radio/episodes/ep06-lut6-metabolic-jouleos.m4a",
+      "enclosure_bytes": 4994019,
+      "opus_24k_bytes": 918259,
+      "vtt_transcript_url": "https://research.openie.dev/media/radio/captions/ep06-lut6-metabolic-jouleos.vtt",
+      "wai1_content_blake3": "db481cb91aab1a4d0070ed6ea273639a5c7bc054989fb12e0f9b290c3b260ffa"
+    },
+    {
+      "episode": 5,
+      "guid": "openie-radio-ep05-game-engines-everywhere",
+      "title": "Ep. 5: Writing a Game Once \u2014 Q32.32 Lockstep, DirectX 12/Metal/Vulkan & Closing GE-H1..H9",
+      "duration_sec": 291,
+      "enclosure_url": "https://research.openie.dev/media/radio/episodes/ep05-game-engines-everywhere.m4a",
+      "enclosure_bytes": 4947143,
+      "opus_24k_bytes": 892702,
+      "vtt_transcript_url": "https://research.openie.dev/media/radio/captions/ep05-game-engines-everywhere.vtt",
+      "wai1_content_blake3": "d5b4be4c07edfb8acfda2a2605c91faddc8700841dde99d329ea0ebff0d22534"
+    },
+    {
+      "episode": 4,
+      "guid": "openie-radio-ep04-deterministic-null-satb",
+      "title": "Ep. 4: Deterministic Null & SATB \u2014 Pre-Registered Baselines and INA238 Shunt Rails vs. RAPL",
+      "duration_sec": 313,
+      "enclosure_url": "https://research.openie.dev/media/radio/episodes/ep04-deterministic-null-satb.m4a",
+      "enclosure_bytes": 5467820,
+      "opus_24k_bytes": 963149,
+      "vtt_transcript_url": "https://research.openie.dev/media/radio/captions/ep04-deterministic-null-satb.vtt",
+      "wai1_content_blake3": "c5f9a8292f0c105a5a639197fb355c9c0c1c2b199141b40353e73de19398417d"
+    },
+    {
+      "episode": 3,
+      "guid": "openie-radio-ep03-rce-world-coding",
+      "title": "Ep. 3: World Coding \u2014 The Reality Code Engine, FormJEPA/FormEBM & 40/40 Verified Repair",
+      "duration_sec": 312,
+      "enclosure_url": "https://research.openie.dev/media/radio/episodes/ep03-rce-world-coding.m4a",
+      "enclosure_bytes": 5216340,
+      "opus_24k_bytes": 952939,
+      "vtt_transcript_url": "https://research.openie.dev/media/radio/captions/ep03-rce-world-coding.vtt",
+      "wai1_content_blake3": "0947e732b536fe0210404c579c40c68483ca050f6e2343428057ae2b39e3d97b"
+    },
+    {
+      "episode": 2,
+      "guid": "openie-radio-ep02-communication-tool-avalanche",
+      "title": "Ep. 2: The Communication Tool Avalanche \u2014 Quorum Ratchets, 1950\u20132026 AI Winters & DES-10",
+      "duration_sec": 351,
+      "enclosure_url": "https://research.openie.dev/media/radio/episodes/ep02-communication-tool-avalanche.m4a",
+      "enclosure_bytes": 5890990,
+      "opus_24k_bytes": 1070748,
+      "vtt_transcript_url": "https://research.openie.dev/media/radio/captions/ep02-communication-tool-avalanche.vtt",
+      "wai1_content_blake3": "27280bdf752931865762c375a9a2aa414d8c1e8d7f9bc846425ea0b2867cc10b"
+    },
+    {
+      "episode": 1,
+      "guid": "openie-radio-ep01-global-literature-radar",
+      "title": "Ep. 1: Live Global Radar \u2014 Open-Access Preprints vs. OpenIE Commit Gates",
+      "duration_sec": 329,
+      "enclosure_url": "https://research.openie.dev/media/radio/episodes/ep01-global-literature-radar.m4a",
+      "enclosure_bytes": 5492407,
+      "opus_24k_bytes": 999881,
+      "vtt_transcript_url": "https://research.openie.dev/media/radio/captions/ep01-global-literature-radar.vtt",
+      "wai1_content_blake3": "edb5fed2ae0452d345c19938d0c8cfd34055bb06ae921d81ef99eb7f8b2bd122"
+    }
+  ],
+  "tv_studies": [
+    {
+      "study_index": 1,
+      "study_slug": "agency",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/agency-15s.mp4",
+        "https://research.openie.dev/media/tv/films/agency-45s.mp4",
+        "https://research.openie.dev/media/tv/films/agency-90s.mp4",
+        "https://research.openie.dev/media/tv/films/agency-180s.mp4",
+        "https://research.openie.dev/media/tv/films/agency-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "d3724a2953a4129caba3f33efffa3018bb07bba69f5bc001a0c31b7efd7c0e6e"
+    },
+    {
+      "study_index": 2,
+      "study_slug": "ai-coding-market",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/ai-coding-market-15s.mp4",
+        "https://research.openie.dev/media/tv/films/ai-coding-market-45s.mp4",
+        "https://research.openie.dev/media/tv/films/ai-coding-market-90s.mp4",
+        "https://research.openie.dev/media/tv/films/ai-coding-market-180s.mp4",
+        "https://research.openie.dev/media/tv/films/ai-coding-market-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "b1505b6e8d063aa486aa5e07161d839669e3bb7ba4de57be12324c0ea6e776e7"
+    },
+    {
+      "study_index": 3,
+      "study_slug": "ai-reads-human",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/ai-reads-human-15s.mp4",
+        "https://research.openie.dev/media/tv/films/ai-reads-human-45s.mp4",
+        "https://research.openie.dev/media/tv/films/ai-reads-human-90s.mp4",
+        "https://research.openie.dev/media/tv/films/ai-reads-human-180s.mp4",
+        "https://research.openie.dev/media/tv/films/ai-reads-human-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "d51d388a5d115e6bca9fee222a1c4340ceffd3f79184946671a115290a64cc9f"
+    },
+    {
+      "study_index": 4,
+      "study_slug": "communication-avalanche",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/communication-avalanche-15s.mp4",
+        "https://research.openie.dev/media/tv/films/communication-avalanche-45s.mp4",
+        "https://research.openie.dev/media/tv/films/communication-avalanche-90s.mp4",
+        "https://research.openie.dev/media/tv/films/communication-avalanche-180s.mp4",
+        "https://research.openie.dev/media/tv/films/communication-avalanche-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "93321c14f8c81543b2177c1e1fc9aadf6c2820e68afe3a7fb984272b5c38aea3"
+    },
+    {
+      "study_index": 5,
+      "study_slug": "deterministic-null",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/deterministic-null-15s.mp4",
+        "https://research.openie.dev/media/tv/films/deterministic-null-45s.mp4",
+        "https://research.openie.dev/media/tv/films/deterministic-null-90s.mp4",
+        "https://research.openie.dev/media/tv/films/deterministic-null-180s.mp4",
+        "https://research.openie.dev/media/tv/films/deterministic-null-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "0b4fec73af02968770dc5eab188d37538c951c11ed2054ee634e39eb49390e39"
+    },
+    {
+      "study_index": 6,
+      "study_slug": "eco-avalanche",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/eco-avalanche-15s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-avalanche-45s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-avalanche-90s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-avalanche-180s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-avalanche-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "dfa21d08a7e904d0253d17b4a2de97a7900864cf2370e8c760084f950d28a553"
+    },
+    {
+      "study_index": 7,
+      "study_slug": "eco-compute",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/eco-compute-15s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-compute-45s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-compute-90s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-compute-180s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-compute-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "64ac8ed520d86ca619dce459f0558449dd0af290cbf7769033c8c1b82aadd5a0"
+    },
+    {
+      "study_index": 8,
+      "study_slug": "eco-database",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/eco-database-15s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-database-45s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-database-90s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-database-180s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-database-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "5abe169536bcc4ca67809fe1b45c0702ad466424ab056c20a1bbfc63c6382746"
+    },
+    {
+      "study_index": 9,
+      "study_slug": "eco-knowledge",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/eco-knowledge-15s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-knowledge-45s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-knowledge-90s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-knowledge-180s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-knowledge-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "c449a1e2b8d8f2564a9f2d662f02ff26ead18a7b52d916ab921dde757fbae129"
+    },
+    {
+      "study_index": 10,
+      "study_slug": "eco-stack",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/eco-stack-15s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-stack-45s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-stack-90s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-stack-180s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-stack-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "81ed6f14368f6417642c56e2286bc8e653a4e66e310b1ae9d37bb50997a543ca"
+    },
+    {
+      "study_index": 11,
+      "study_slug": "eco-synthesis",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/eco-synthesis-15s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-synthesis-45s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-synthesis-90s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-synthesis-180s.mp4",
+        "https://research.openie.dev/media/tv/films/eco-synthesis-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "52889b3c7a79de4fffc88fecaac2c5efba3afd4a85a46acb01544728b859f83c"
+    },
+    {
+      "study_index": 12,
+      "study_slug": "from-ephemeral-inference-to-compiled-agency",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/from-ephemeral-inference-to-compiled-agency-15s.mp4",
+        "https://research.openie.dev/media/tv/films/from-ephemeral-inference-to-compiled-agency-45s.mp4",
+        "https://research.openie.dev/media/tv/films/from-ephemeral-inference-to-compiled-agency-90s.mp4",
+        "https://research.openie.dev/media/tv/films/from-ephemeral-inference-to-compiled-agency-180s.mp4",
+        "https://research.openie.dev/media/tv/films/from-ephemeral-inference-to-compiled-agency-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "962f68a272dc9ffd93aca0ab171d73e35d3b1196b7457876f5badfdab5b9e622"
+    },
+    {
+      "study_index": 13,
+      "study_slug": "game-engines",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/game-engines-15s.mp4",
+        "https://research.openie.dev/media/tv/films/game-engines-45s.mp4",
+        "https://research.openie.dev/media/tv/films/game-engines-90s.mp4",
+        "https://research.openie.dev/media/tv/films/game-engines-180s.mp4",
+        "https://research.openie.dev/media/tv/films/game-engines-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "4f37b8eb5c4c5cedbbf7c9da3f33f031ec2a0e885365aad2965ca0870b4de2b1"
+    },
+    {
+      "study_index": 14,
+      "study_slug": "gates",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/gates-15s.mp4",
+        "https://research.openie.dev/media/tv/films/gates-45s.mp4",
+        "https://research.openie.dev/media/tv/films/gates-90s.mp4",
+        "https://research.openie.dev/media/tv/films/gates-180s.mp4",
+        "https://research.openie.dev/media/tv/films/gates-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "c7242b77c3c5db2779c2a5606989ca38e83dc475659051f7a3bc20e91532cd49"
+    },
+    {
+      "study_index": 15,
+      "study_slug": "interface-economics",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/interface-economics-15s.mp4",
+        "https://research.openie.dev/media/tv/films/interface-economics-45s.mp4",
+        "https://research.openie.dev/media/tv/films/interface-economics-90s.mp4",
+        "https://research.openie.dev/media/tv/films/interface-economics-180s.mp4",
+        "https://research.openie.dev/media/tv/films/interface-economics-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "f7f6a8205cad4cf0ec26b6e20ff6ce5e5468f263bd4d59004169d97fcfccb83c"
+    },
+    {
+      "study_index": 16,
+      "study_slug": "jouleos",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/jouleos-15s.mp4",
+        "https://research.openie.dev/media/tv/films/jouleos-45s.mp4",
+        "https://research.openie.dev/media/tv/films/jouleos-90s.mp4",
+        "https://research.openie.dev/media/tv/films/jouleos-180s.mp4",
+        "https://research.openie.dev/media/tv/films/jouleos-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "1dfcf3f7f3b114c43b3f0dd9bd8e3872b101e057f6634f1058897b85a7bf42f2"
+    },
+    {
+      "study_index": 17,
+      "study_slug": "latency",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/latency-15s.mp4",
+        "https://research.openie.dev/media/tv/films/latency-45s.mp4",
+        "https://research.openie.dev/media/tv/films/latency-90s.mp4",
+        "https://research.openie.dev/media/tv/films/latency-180s.mp4",
+        "https://research.openie.dev/media/tv/films/latency-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "57a15fec91c2c55b21a19a5536ec192d4088ac92a14ae62665fa1391fa86d8dc"
+    },
+    {
+      "study_index": 18,
+      "study_slug": "lut-adapt",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/lut-adapt-15s.mp4",
+        "https://research.openie.dev/media/tv/films/lut-adapt-45s.mp4",
+        "https://research.openie.dev/media/tv/films/lut-adapt-90s.mp4",
+        "https://research.openie.dev/media/tv/films/lut-adapt-180s.mp4",
+        "https://research.openie.dev/media/tv/films/lut-adapt-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "fc157cbbda4afd74bcf95ba24deded95661aa67f4bfaf9e11811f1ae5ad18ba3"
+    },
+    {
+      "study_index": 19,
+      "study_slug": "lut6-codon-nucleus",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/lut6-codon-nucleus-15s.mp4",
+        "https://research.openie.dev/media/tv/films/lut6-codon-nucleus-45s.mp4",
+        "https://research.openie.dev/media/tv/films/lut6-codon-nucleus-90s.mp4",
+        "https://research.openie.dev/media/tv/films/lut6-codon-nucleus-180s.mp4",
+        "https://research.openie.dev/media/tv/films/lut6-codon-nucleus-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "1cea1f20bc2c837e34fbceaed20cfdd9d1f29e6e6538a8155b83d6f0949516eb"
+    },
+    {
+      "study_index": 20,
+      "study_slug": "mei",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/mei-15s.mp4",
+        "https://research.openie.dev/media/tv/films/mei-45s.mp4",
+        "https://research.openie.dev/media/tv/films/mei-90s.mp4",
+        "https://research.openie.dev/media/tv/films/mei-180s.mp4",
+        "https://research.openie.dev/media/tv/films/mei-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "0b7af1e9c4d4297e9e709d7e9d21a8cf213a3bfb0e8d06c4f25dd82fad529af5"
+    },
+    {
+      "study_index": 21,
+      "study_slug": "rce",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/rce-15s.mp4",
+        "https://research.openie.dev/media/tv/films/rce-45s.mp4",
+        "https://research.openie.dev/media/tv/films/rce-90s.mp4",
+        "https://research.openie.dev/media/tv/films/rce-180s.mp4",
+        "https://research.openie.dev/media/tv/films/rce-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "7f3776aa94250e0aa5998242e3e2c9c4820616af0529c48e59a1bacad2d9fbc4"
+    },
+    {
+      "study_index": 22,
+      "study_slug": "rce-compile",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/rce-compile-15s.mp4",
+        "https://research.openie.dev/media/tv/films/rce-compile-45s.mp4",
+        "https://research.openie.dev/media/tv/films/rce-compile-90s.mp4",
+        "https://research.openie.dev/media/tv/films/rce-compile-180s.mp4",
+        "https://research.openie.dev/media/tv/films/rce-compile-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "fadbc7d8dcb1a47203e9a23d9cce7bd5f8f563b605bcf73cefc9cf915c5f00ce"
+    },
+    {
+      "study_index": 23,
+      "study_slug": "rce-form-jepa",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/rce-form-jepa-15s.mp4",
+        "https://research.openie.dev/media/tv/films/rce-form-jepa-45s.mp4",
+        "https://research.openie.dev/media/tv/films/rce-form-jepa-90s.mp4",
+        "https://research.openie.dev/media/tv/films/rce-form-jepa-180s.mp4",
+        "https://research.openie.dev/media/tv/films/rce-form-jepa-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "7d6f753788b1354f9484ae6140d26ec1761ae92ba0c3bd70ddf70427ba262d86"
+    },
+    {
+      "study_index": 24,
+      "study_slug": "rce-jepa",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/rce-jepa-15s.mp4",
+        "https://research.openie.dev/media/tv/films/rce-jepa-45s.mp4",
+        "https://research.openie.dev/media/tv/films/rce-jepa-90s.mp4",
+        "https://research.openie.dev/media/tv/films/rce-jepa-180s.mp4",
+        "https://research.openie.dev/media/tv/films/rce-jepa-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "5acc85ec56133dcde9ec47f73fb57a6b3ba8a8e16c9ef395ba96e9085e3ec7ef"
+    },
+    {
+      "study_index": 25,
+      "study_slug": "rce-vc",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/rce-vc-15s.mp4",
+        "https://research.openie.dev/media/tv/films/rce-vc-45s.mp4",
+        "https://research.openie.dev/media/tv/films/rce-vc-90s.mp4",
+        "https://research.openie.dev/media/tv/films/rce-vc-180s.mp4",
+        "https://research.openie.dev/media/tv/films/rce-vc-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "78af91ac2877ec1d9ba1675afdbe8e29f0df42620566e254143236934752ca28"
+    },
+    {
+      "study_index": 26,
+      "study_slug": "satb-harness",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/satb-harness-15s.mp4",
+        "https://research.openie.dev/media/tv/films/satb-harness-45s.mp4",
+        "https://research.openie.dev/media/tv/films/satb-harness-90s.mp4",
+        "https://research.openie.dev/media/tv/films/satb-harness-180s.mp4",
+        "https://research.openie.dev/media/tv/films/satb-harness-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "93b3c339073ad96f37bbeff47f1e2c5d3d21a4415efd450d0c2c2eec666528b2"
+    },
+    {
+      "study_index": 27,
+      "study_slug": "satiation",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/satiation-15s.mp4",
+        "https://research.openie.dev/media/tv/films/satiation-45s.mp4",
+        "https://research.openie.dev/media/tv/films/satiation-90s.mp4",
+        "https://research.openie.dev/media/tv/films/satiation-180s.mp4",
+        "https://research.openie.dev/media/tv/films/satiation-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "883d60799f4e54caf53499c4472d2f26bbfc1342d194ee0711155c9ecfef99d7"
+    },
+    {
+      "study_index": 28,
+      "study_slug": "spellcheck",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/spellcheck-15s.mp4",
+        "https://research.openie.dev/media/tv/films/spellcheck-45s.mp4",
+        "https://research.openie.dev/media/tv/films/spellcheck-90s.mp4",
+        "https://research.openie.dev/media/tv/films/spellcheck-180s.mp4",
+        "https://research.openie.dev/media/tv/films/spellcheck-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "af3293b1f69a3436a483ac41889d3266c432870e051574d182a145dd75a3a424"
+    },
+    {
+      "study_index": 29,
+      "study_slug": "standards-spec-barrier",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/standards-spec-barrier-15s.mp4",
+        "https://research.openie.dev/media/tv/films/standards-spec-barrier-45s.mp4",
+        "https://research.openie.dev/media/tv/films/standards-spec-barrier-90s.mp4",
+        "https://research.openie.dev/media/tv/films/standards-spec-barrier-180s.mp4",
+        "https://research.openie.dev/media/tv/films/standards-spec-barrier-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "e045c8e08163202aa898c698b46fbd9939f9fc5e89c4e2970efde56a7fd83731"
+    },
+    {
+      "study_index": 30,
+      "study_slug": "three-body",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/three-body-15s.mp4",
+        "https://research.openie.dev/media/tv/films/three-body-45s.mp4",
+        "https://research.openie.dev/media/tv/films/three-body-90s.mp4",
+        "https://research.openie.dev/media/tv/films/three-body-180s.mp4",
+        "https://research.openie.dev/media/tv/films/three-body-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "a6374667cbb0f5515750f96876cab4a5dde2718c22607adf8a8de4f31786e17a"
+    },
+    {
+      "study_index": 31,
+      "study_slug": "time-as-an-index",
+      "film_slots": [
+        "https://research.openie.dev/media/tv/films/time-as-an-index-15s.mp4",
+        "https://research.openie.dev/media/tv/films/time-as-an-index-45s.mp4",
+        "https://research.openie.dev/media/tv/films/time-as-an-index-90s.mp4",
+        "https://research.openie.dev/media/tv/films/time-as-an-index-180s.mp4",
+        "https://research.openie.dev/media/tv/films/time-as-an-index-tiktok-90s.mp4"
+      ],
+      "film_count": 5,
+      "wai1_content_blake3": "dd755a94e1bf523b2edebdd90f08336bda1c49b90d45fdf185ebc65544597954"
+    }
+  ]
+}
