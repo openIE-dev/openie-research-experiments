@@ -1,0 +1,204 @@
+{
+  "body": {
+    "domain_context": "openie.kit21.fdm_6tier.receipt.v1",
+    "issued_utc": "2026-12-02T10:37:21Z",
+    "kit_id": "kits/formulaic-dreaming-mastery",
+    "payload": {
+      "energy_orthogonal_classes": "measured_j \u22a5 reported_j \u22a5 est_j \u22a5 unmetered",
+      "hardware_drift_audit": {
+        "board_metered": false,
+        "evidence_class": "unmetered",
+        "falsifier_6_pass_by_rail": null,
+        "rails_drift_pct": null,
+        "substrate_id": "unmetered_host"
+      },
+      "host": {
+        "cc_version": "Clang 21.0.0",
+        "cpu_model": "Apple M5 Max",
+        "logical_cpus": 18,
+        "os_kernel": "Darwin 27.2.0 arm64",
+        "python_version": "3.15.2",
+        "ram_gib": 128.0,
+        "recorded_utc": "2026-12-02T10:37:21Z"
+      },
+      "mastery_chain_invariants": {
+        "formula_compresses_world_model_and_llm": true,
+        "formula_eliminates_world_model_symplectic_drift_and_false_admissions": true,
+        "law": "LLM < World Model < True Compressed Formulaic Representation < Compute < Searchable World < LUT",
+        "lut_vs_llm_horizons_per_vin_j_x": null,
+        "searchable_world_vs_world_model_rollouts_per_vin_j_x": null,
+        "strict_6tier_rollouts_per_sec_ordering": true,
+        "strict_6tier_rollouts_per_vin_measured_j_ordering": null,
+        "tier5_searchable_world_zero_collision_full_solve": true,
+        "tier6_lut_zero_collision_preservation": true
+      },
+      "mode": "full",
+      "preregistered_digests": {
+        "formula_blake3": "0fddca2125764b6df537eedfbc55d95b82ecc82a50178b83031c1e7d06d0777b",
+        "formula_bytes_len": "374",
+        "scenarios_blake3": "d480e563421b9e8a401bf9f22a291a6a9cf702ef1b3beb5725c44a8ba8b76bd9",
+        "scenarios_sha256": "3febe574671b506547ee241dfed4dbe9b239125e05863a784997853500cd512c"
+      },
+      "protocol_id": "FDM-6TIER-v1",
+      "provenance_tier": "Signed Provenance \u00b7 Self-Checked",
+      "schema": "openie.kit21.formulaic_dreaming_mastery.v1",
+      "tiers": [
+        {
+          "admissible_rollouts_per_vin_measured_j": null,
+          "collisions": 0,
+          "false_safety_admissions": 0,
+          "llm_calls": 24,
+          "llm_mode": "recorded_thor_ledger_replay",
+          "name": "LLM (Autoregressive Token Rollout)",
+          "representation_bytes": 5027553280,
+          "rollouts_evaluated": 24,
+          "rollouts_per_sec": 0.7396,
+          "rollouts_per_vin_measured_j": null,
+          "safe_completion_rate_pct": 0.0,
+          "safe_goal_completions": 0,
+          "scenarios_evaluated": 16,
+          "symplectic_200step_mean_ee_error_m": 0.4191,
+          "symplectic_200step_mean_rel_energy_drift_pct": 0.0,
+          "telemetry": {
+            "evidence_class": "unmetered",
+            "pkg_reported_j": null,
+            "shunt_samples": 0,
+            "vdd_cpu_soc_measured_j": null,
+            "vdd_gpu_measured_j": null,
+            "vin_carrier_measured_j": null,
+            "wall_ms": 26.1506
+          },
+          "tier": 1,
+          "total_tokens": 7301
+        },
+        {
+          "checksum_guard": 11250.274,
+          "false_safety_admissions": 0,
+          "name": "World Model (Dense FP32 Neural State-Action Predictor, Still Not a Formula)",
+          "one_step_train_mse": 0.0103391,
+          "representation_bytes": 278544,
+          "rollouts_evaluated": 8192,
+          "rollouts_per_sec": 307.62,
+          "rollouts_per_vin_measured_j": null,
+          "safe_completion_rate_pct": 0.0,
+          "safe_goal_completions": 0,
+          "scenarios_evaluated": 32,
+          "symplectic_200step_mean_ee_error_m": 0.5069,
+          "symplectic_200step_mean_rel_energy_drift_pct": 38.806,
+          "telemetry": {
+            "evidence_class": "unmetered",
+            "pkg_reported_j": null,
+            "shunt_samples": 0,
+            "vdd_cpu_soc_measured_j": null,
+            "vdd_gpu_measured_j": null,
+            "vin_carrier_measured_j": null,
+            "wall_ms": 26629.9146
+          },
+          "tier": 2
+        },
+        {
+          "compression_vs_llm_x": 13442655.8,
+          "compression_vs_world_model_x": 744.77,
+          "false_safety_admissions": 0,
+          "name": "True Compressed Formulaic Representation (Symbolic Law AST)",
+          "representation_bytes": 374,
+          "rollouts_evaluated": 520,
+          "rollouts_per_sec": 1577.05,
+          "rollouts_per_vin_measured_j": null,
+          "safe_completion_rate_no_search_pct": 0.0,
+          "scenarios_evaluated": 32,
+          "single_law_safe_completions_no_search": 0,
+          "symplectic_200step_mean_rel_energy_drift_pct": 0.189265,
+          "telemetry": {
+            "evidence_class": "unmetered",
+            "pkg_reported_j": null,
+            "shunt_samples": 0,
+            "vdd_cpu_soc_measured_j": null,
+            "vdd_gpu_measured_j": null,
+            "vin_carrier_measured_j": null,
+            "wall_ms": 329.7292
+          },
+          "tier": 3
+        },
+        {
+          "false_safety_admissions": 0,
+          "name": "Compute (Zero-Float Q32.32 Fixed-Point Formulaic Kernel)",
+          "q32_fnv1a_trace_digest_hex": "d8dd7d3813f887d4",
+          "representation_bytes": 374,
+          "rollouts_evaluated": 262144,
+          "rollouts_per_sec": 20850.12,
+          "rollouts_per_vin_measured_j": null,
+          "scenarios_evaluated": 32,
+          "telemetry": {
+            "evidence_class": "unmetered",
+            "pkg_reported_j": null,
+            "shunt_samples": 0,
+            "vdd_cpu_soc_measured_j": null,
+            "vdd_gpu_measured_j": null,
+            "vin_carrier_measured_j": null,
+            "wall_ms": 12572.7801
+          },
+          "tier": 4,
+          "unsearched_naive_pd_safe_completions": 0
+        },
+        {
+          "cbf_and_bound_pruned_branches": 307200,
+          "collisions": 0,
+          "counterfactual_worlds_searched": 409600,
+          "false_safety_admissions": 0,
+          "integration_ticks_executed": 15947040,
+          "mean_ticks_per_world_after_pruning": 38.93,
+          "name": "Searchable World (Counterfactual Code + Simulation Dreaming Engine)",
+          "rollouts_per_sec": 41018.2,
+          "rollouts_per_vin_measured_j": null,
+          "safe_completion_rate_pct": 100.0,
+          "safe_goal_completions": 32,
+          "scenarios_evaluated": 32,
+          "telemetry": {
+            "evidence_class": "unmetered",
+            "pkg_reported_j": null,
+            "shunt_samples": 0,
+            "vdd_cpu_soc_measured_j": null,
+            "vdd_gpu_measured_j": null,
+            "vin_carrier_measured_j": null,
+            "wall_ms": 9985.8112
+          },
+          "tier": 5
+        },
+        {
+          "accumulator_guard": 32000000000,
+          "collisions": 0,
+          "equivalent_80step_horizons": 4000000,
+          "false_safety_admissions": 0,
+          "lut_cells": 65536,
+          "lut_queries_evaluated": 320000000,
+          "name": "LUT (Downward-Crystallized O(1) Content-Addressed Policy Lookup Table)",
+          "nj_per_lut_query_vin_measured": null,
+          "ns_per_lut_query": 1.3108,
+          "representation_bytes": 262144,
+          "rollouts_per_sec": 9536081.55,
+          "rollouts_per_vin_measured_j": null,
+          "safe_completion_rate_pct": 100.0,
+          "safe_goal_completions": 32,
+          "scenarios_evaluated": 32,
+          "telemetry": {
+            "evidence_class": "unmetered",
+            "pkg_reported_j": null,
+            "shunt_samples": 0,
+            "vdd_cpu_soc_measured_j": null,
+            "vdd_gpu_measured_j": null,
+            "vin_carrier_measured_j": null,
+            "wall_ms": 419.4595
+          },
+          "tier": 6
+        }
+      ]
+    },
+    "provenance_tier": "Signed Provenance \u00b7 Self-Checked",
+    "schema": "openie.signed_provenance_receipt.v1",
+    "self_attested_not_third_party_verified": true
+  },
+  "body_blake3": "96896fcd8d44ce32dc0f8e7be29a9fe5dcc726bd31b31e416cdb54bb13500047",
+  "ed25519_public_key_hex": "3757adfd6bd75919640d494943489e716b0b273938b9ed7c72e3efc3fc65441e",
+  "ed25519_signature_hex": "d72415c49324265bee54356a386cce832a5da8d9eeb854b6c615a6bde968f2fdb068409520561ca1415156c517e763712c5049f4af43d496361f88aebdcefe0a"
+}

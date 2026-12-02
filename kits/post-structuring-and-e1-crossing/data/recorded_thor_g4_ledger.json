@@ -1,0 +1,634 @@
+{
+  "0026586ceda28c2c657c143b": {
+    "candidate_stripped": "} else if (!hasContentType || contentType.mediaType.indexOf('json') === -1) {",
+    "completion_tokens": 24,
+    "pr_number": 7067,
+    "prompt_tokens": 986,
+    "repo": "fastify/fastify",
+    "total_tokens": 1010
+  },
+  "01838c5287ae945f7cc819e5": {
+    "candidate_stripped": "Literal(ref s) => s.matches_all(candidate.path.as_bytes()),",
+    "completion_tokens": 18,
+    "pr_number": 3613,
+    "prompt_tokens": 530,
+    "repo": "BurntSushi/ripgrep",
+    "total_tokens": 548
+  },
+  "0651393ad1d5ec54bd300a96": {
+    "candidate_stripped": "if isinstance(text, str) or text.startswith('~'):",
+    "completion_tokens": 16,
+    "pr_number": 3067,
+    "prompt_tokens": 651,
+    "repo": "Textualize/rich",
+    "total_tokens": 667
+  },
+  "0da818ae56fd9e8aa3c164e0": {
+    "candidate_stripped": "usageTemplate_r5       = `{{if .UsageText}}{{wrap .UsageText 3}}{{else}}{{.FullName}}{{if .VisibleFlags}} [options]{{end}}{{if .ArgsUsage}} {{.ArgsUsage}}{{else}}{{if .Arguments}} {{template \"argsTemplate\" .}}{{end}}{{end}}{{end}}`",
+    "completion_tokens": 71,
+    "pr_number": 2139,
+    "prompt_tokens": 938,
+    "repo": "urfave/cli",
+    "total_tokens": 1009
+  },
+  "0e3f65f6da13eb2635aa84bd": {
+    "candidate_stripped": "loc = this.req.get('Referrer') || '/';",
+    "completion_tokens": 17,
+    "pr_number": 5555,
+    "prompt_tokens": 563,
+    "repo": "expressjs/express",
+    "total_tokens": 580
+  },
+  "0ef37eb8870a2f1a3c405f6a": {
+    "candidate_stripped": "result_r4 = append(result_r4, parent.CommandPath()+\" - \"+parent.Short)",
+    "completion_tokens": 23,
+    "pr_number": 1771,
+    "prompt_tokens": 581,
+    "repo": "spf13/cobra",
+    "total_tokens": 604
+  },
+  "10aab869203e441b3591b76a": {
+    "candidate_stripped": "func (l *Level) UnmarshalText(text []byte) error {",
+    "completion_tokens": 19,
+    "pr_number": 1429,
+    "prompt_tokens": 662,
+    "repo": "uber-go/zap",
+    "total_tokens": 681
+  },
+  "166a2204f44c78c5997c0123": {
+    "candidate_stripped": "or filename.startswith(\"/\") or filename.startswith(\"\\\\\")",
+    "completion_tokens": 14,
+    "pr_number": 2971,
+    "prompt_tokens": 491,
+    "repo": "pallets/werkzeug",
+    "total_tokens": 505
+  },
+  "1a151c61569ad139be7133d4": {
+    "candidate_stripped": "int LZ4_decompress_safe_partial(const char* src, char* dst, int compressedSize, int targetOutputSize, int dstCapacity) {",
+    "completion_tokens": 34,
+    "pr_number": 1879,
+    "prompt_tokens": 699,
+    "repo": "lz4/lz4",
+    "total_tokens": 733
+  },
+  "1d120e238be9f8fc5bd9904a": {
+    "candidate_stripped": "the names are allowed. For example, ``codes.ok``, ``codes.OK``, and ``codes.TOO_EARLY``",
+    "completion_tokens": 29,
+    "pr_number": 6592,
+    "prompt_tokens": 614,
+    "repo": "psf/requests",
+    "total_tokens": 643
+  },
+  "1d3b291bf9d814a9518fd09f": {
+    "candidate_stripped": "yamlDoc.Name = cmd.CommandPath()",
+    "completion_tokens": 12,
+    "pr_number": 1771,
+    "prompt_tokens": 539,
+    "repo": "spf13/cobra",
+    "total_tokens": 551
+  },
+  "1de1d1c3c0426a170d9f8d64": {
+    "candidate_stripped": "basename := strings.ReplaceAll(cmd.CommandPath(), \" \", \"_\") + \".yaml\"",
+    "completion_tokens": 22,
+    "pr_number": 1771,
+    "prompt_tokens": 559,
+    "repo": "spf13/cobra",
+    "total_tokens": 581
+  },
+  "1f7eac99a21cc004a1d5c75e": {
+    "candidate_stripped": "ValueHint::DirPath => \"directory\",",
+    "completion_tokens": 14,
+    "pr_number": 6477,
+    "prompt_tokens": 772,
+    "repo": "clap-rs/clap",
+    "total_tokens": 786
+  },
+  "1fc72fa59f8e60930b99c5c2": {
+    "candidate_stripped": "isCustomSerializerCompiler: typeof opts_r4?.compilersFactory?.buildSerializer === 'function'",
+    "completion_tokens": 25,
+    "pr_number": 6657,
+    "prompt_tokens": 808,
+    "repo": "fastify/fastify",
+    "total_tokens": 833
+  },
+  "23ff0fa88ac4a4e27f1a8df9": {
+    "candidate_stripped": "self.matches_all_candidate(&Candidate::new(path.as_ref()).with_required_extensions())",
+    "completion_tokens": 21,
+    "pr_number": 3613,
+    "prompt_tokens": 549,
+    "repo": "BurntSushi/ripgrep",
+    "total_tokens": 570
+  },
+  "275c0beb90ff7dd2b7a5f17a": {
+    "candidate_stripped": "export const INVALID_DATE_STRING = 'Invalid Date String'",
+    "completion_tokens": 15,
+    "pr_number": 980,
+    "prompt_tokens": 680,
+    "repo": "iamkun/dayjs",
+    "total_tokens": 695
+  },
+  "2a2a0c1f353a5436acef0d1f": {
+    "candidate_stripped": "result_r5 = append(result_r5, parent.CommandPath()+\" - \"+parent.Short)",
+    "completion_tokens": 23,
+    "pr_number": 1771,
+    "prompt_tokens": 581,
+    "repo": "spf13/cobra",
+    "total_tokens": 604
+  },
+  "33790b9ff37feeb4f544f6fd": {
+    "candidate_stripped": "export function find<T extends AnyNode, S extends string>(",
+    "completion_tokens": 16,
+    "pr_number": 4967,
+    "prompt_tokens": 538,
+    "repo": "cheeriojs/cheerio",
+    "total_tokens": 554
+  },
+  "3397133a95ad2e206f467efd": {
+    "candidate_stripped": "v = cty.ObjectVal(values)",
+    "completion_tokens": 13,
+    "pr_number": 625,
+    "prompt_tokens": 663,
+    "repo": "hashicorp/hcl",
+    "total_tokens": 676
+  },
+  "3d4af32250878093731f47c4": {
+    "candidate_stripped": "if (typeof preset === 'string' && !isLocal) {",
+    "completion_tokens": 19,
+    "pr_number": 2532,
+    "prompt_tokens": 686,
+    "repo": "iamkun/dayjs",
+    "total_tokens": 705
+  },
+  "3d659cec865d22c03d90d463": {
+    "candidate_stripped": "matchMap: (fn: (elem: AnyNode) => P, elems: Cheerio<AnyNode>) => Element[],",
+    "completion_tokens": 30,
+    "pr_number": 4967,
+    "prompt_tokens": 585,
+    "repo": "cheeriojs/cheerio",
+    "total_tokens": 615
+  },
+  "3d6660dbc8c444931f2bbba3": {
+    "candidate_stripped": "static int LZ4_decompress_safe_partial_withPrefix64k(const char* source, char* dest, int compressedSize, int targetOutputSize, int dstCapacity) {",
+    "completion_tokens": 40,
+    "pr_number": 1879,
+    "prompt_tokens": 735,
+    "repo": "lz4/lz4",
+    "total_tokens": 775
+  },
+  "40bd29fcbb87b23e65388822": {
+    "candidate_stripped": "type CompletionFunc func(cmd *Command, args []string, toComplete string) ([]string, ShellCompDirective)",
+    "completion_tokens": 27,
+    "pr_number": 2234,
+    "prompt_tokens": 957,
+    "repo": "spf13/cobra",
+    "total_tokens": 984
+  },
+  "441c52460ea5a4da0690293d": {
+    "candidate_stripped": "``codes.okay`` all correspond to the HTTP status code 425.",
+    "completion_tokens": 21,
+    "pr_number": 6592,
+    "prompt_tokens": 619,
+    "repo": "psf/requests",
+    "total_tokens": 640
+  },
+  "466fc797024cc8eb4e1e811e": {
+    "candidate_stripped": "return this._findBySelector(selectorOrHaystack, Number.POSITIVE_INFINITY, true);",
+    "completion_tokens": 22,
+    "pr_number": 4967,
+    "prompt_tokens": 509,
+    "repo": "cheeriojs/cheerio",
+    "total_tokens": 531
+  },
+  "47d46ce81171dbe1aca2614a": {
+    "candidate_stripped": "pub fn matches_all_candidate(&self, path: &Candidate<'_>) -> bool {",
+    "completion_tokens": 55,
+    "pr_number": 3613,
+    "prompt_tokens": 517,
+    "repo": "BurntSushi/ripgrep",
+    "total_tokens": 572
+  },
+  "48fd2967d2f25591adb8db2b": {
+    "candidate_stripped": "usageTemplate       = `{{if .UsageText}}{{wrap .UsageText 3}}{{else}}{{.FullName}}{{if .VisibleFlags}} [options]{{end}}{{if .ArgsUsage}} {{.ArgsUsage}}{{else}}{{if .Arguments}} {{template \"argsTemplate\" .}}{{end}}{{end}}{{end}}`",
+    "completion_tokens": 69,
+    "pr_number": 2139,
+    "prompt_tokens": 934,
+    "repo": "urfave/cli",
+    "total_tokens": 1003
+  },
+  "4ae297d22b1e6d6da5fc9c61": {
+    "candidate_stripped": "The ``codes`` object defines a mapping from common names for HTTP statuses to their numerical codes, accessible either as attributes or as dictionary items.",
+    "completion_tokens": 32,
+    "pr_number": 6592,
+    "prompt_tokens": 499,
+    "repo": "psf/requests",
+    "total_tokens": 531
+  },
+  "4d7f954619157b09a6969c28": {
+    "candidate_stripped": "elif isinstance(text, Text) or isinstance(text, str):",
+    "completion_tokens": 17,
+    "pr_number": 3067,
+    "prompt_tokens": 653,
+    "repo": "Textualize/rich",
+    "total_tokens": 670
+  },
+  "4efb2e9f14e2d3aa053859cd": {
+    "candidate_stripped": "func (l *Level) unmarshalText(text []byte) bool {",
+    "completion_tokens": 19,
+    "pr_number": 1429,
+    "prompt_tokens": 661,
+    "repo": "uber-go/zap",
+    "total_tokens": 680
+  },
+  "501917926d81df7a9220bf48": {
+    "candidate_stripped": "return value !== undefined ? value : this.raw.getHeader(key) || this.raw.getContentType()",
+    "completion_tokens": 23,
+    "pr_number": 7067,
+    "prompt_tokens": 863,
+    "repo": "fastify/fastify",
+    "total_tokens": 886
+  },
+  "581f0b61739fcebbc41ffa2e": {
+    "candidate_stripped": "{{if .UsageText}}{{wrap .UsageText 3}}{{else}}{{.FullName}}{{if .VisibleCommands}} [options]{{end}}{{if .ArgsUsage}} {{.ArgsUsage}}{{else}}{{if .Arguments}} [arguments...]{{end}}{{end}}{{end}}{{if .Category}}",
+    "completion_tokens": 63,
+    "pr_number": 2139,
+    "prompt_tokens": 869,
+    "repo": "urfave/cli",
+    "total_tokens": 932
+  },
+  "5903bd135714704b062659cd": {
+    "candidate_stripped": "const result = await exports.requireOrImport(file, esmDecorator);",
+    "completion_tokens": 19,
+    "pr_number": 6367,
+    "prompt_tokens": 583,
+    "repo": "mochajs/mocha",
+    "total_tokens": 602
+  },
+  "5a3048a0d8ddeb63014b58c3": {
+    "candidate_stripped": "res.location = function location(url) { if (url instanceof URL) url = url.toString(); var loc = url;",
+    "completion_tokens": 28,
+    "pr_number": 5555,
+    "prompt_tokens": 542,
+    "repo": "expressjs/express",
+    "total_tokens": 570
+  },
+  "5d159ebd6dff71c537319fa1": {
+    "candidate_stripped": "this.error(message, { code: 'commander.unknownCommand', source: 'unknown' });",
+    "completion_tokens": 24,
+    "pr_number": 2653,
+    "prompt_tokens": 781,
+    "repo": "tj/commander.js",
+    "total_tokens": 805
+  },
+  "63cc785c598a703007176e02": {
+    "candidate_stripped": "isCustomSerializerCompiler: typeof opts?.compilersFactory?.buildSerializer === 'function'",
+    "completion_tokens": 23,
+    "pr_number": 6657,
+    "prompt_tokens": 798,
+    "repo": "fastify/fastify",
+    "total_tokens": 821
+  },
+  "6475a300d7dce24039003cf4": {
+    "candidate_stripped": "this.setOptionValueWithSource(name, option.defaultValue, undefined);",
+    "completion_tokens": 18,
+    "pr_number": 2653,
+    "prompt_tokens": 776,
+    "repo": "tj/commander.js",
+    "total_tokens": 794
+  },
+  "67f6c5607472cd7279bc8ab6": {
+    "candidate_stripped": "def prepare_request(self, request):",
+    "completion_tokens": 33,
+    "pr_number": 5681,
+    "prompt_tokens": 804,
+    "repo": "psf/requests",
+    "total_tokens": 837
+  },
+  "68afe5d7264b67191ba77e07": {
+    "candidate_stripped": "func (m *Mock) AssertCalled(t TestingT, methodName string, arguments ...interface{}) bool {",
+    "completion_tokens": 25,
+    "pr_number": 1074,
+    "prompt_tokens": 852,
+    "repo": "stretchr/testify",
+    "total_tokens": 877
+  },
+  "6e7ebfec0449bf64b81397f2": {
+    "candidate_stripped": "usageTemplate_r4       = `{{if .UsageText}}{{wrap .UsageText 3}}{{else}}{{.FullName}}{{if .VisibleFlags}} [options]{{end}}{{if .ArgsUsage}} {{.ArgsUsage}}{{else}}{{if .Arguments}} {{template \"argsTemplate\" .}}{{end}}{{end}}{{end}}`",
+    "completion_tokens": 71,
+    "pr_number": 2139,
+    "prompt_tokens": 938,
+    "repo": "urfave/cli",
+    "total_tokens": 1009
+  },
+  "731228c8448b39aeaaa3b617": {
+    "candidate_stripped": "static int LZ4_decompress_safe_partial_withSmallPrefix(const char* source, char* dest, int compressedSize, int targetOutputSize, int dstCapacity, int prefixSize)",
+    "completion_tokens": 41,
+    "pr_number": 1879,
+    "prompt_tokens": 689,
+    "repo": "lz4/lz4",
+    "total_tokens": 730
+  },
+  "788b54de4280b67c512f339c": {
+    "candidate_stripped": "loc_r2 = this.req.get('Referrer') || '/';",
+    "completion_tokens": 19,
+    "pr_number": 5555,
+    "prompt_tokens": 575,
+    "repo": "expressjs/express",
+    "total_tokens": 594
+  },
+  "7c2871fae5a7f1034f077cce": {
+    "candidate_stripped": "result_r3 = append(result_r3, parent.CommandPath()+\" - \"+parent.Short)",
+    "completion_tokens": 23,
+    "pr_number": 1771,
+    "prompt_tokens": 581,
+    "repo": "spf13/cobra",
+    "total_tokens": 604
+  },
+  "7e3d24fa7b32707a089f9474": {
+    "candidate_stripped": "if (Ls[presetLower] || Ls[presetLower + '-en']) {",
+    "completion_tokens": 24,
+    "pr_number": 2532,
+    "prompt_tokens": 697,
+    "repo": "iamkun/dayjs",
+    "total_tokens": 721
+  },
+  "81b331ee2218e40f9cff93ec": {
+    "candidate_stripped": "def invoke(self, callback: Command, /, *args: t.Any, **kwargs: t.Any) -> t.Any: ...",
+    "completion_tokens": 32,
+    "pr_number": 2972,
+    "prompt_tokens": 621,
+    "repo": "pallets/click",
+    "total_tokens": 653
+  },
+  "83b43a95e6370a493c02f39d": {
+    "candidate_stripped": "func NoFileCompletions(cmd *Command, args []string, toComplete string) ([]string, ShellCompDirective) {",
+    "completion_tokens": 30,
+    "pr_number": 2234,
+    "prompt_tokens": 950,
+    "repo": "spf13/cobra",
+    "total_tokens": 980
+  },
+  "85f89a2878f2905a3d3cf1c9": {
+    "candidate_stripped": ":param request: :class:`Request` instance to prepare with this session's settings.",
+    "completion_tokens": 23,
+    "pr_number": 5681,
+    "prompt_tokens": 818,
+    "repo": "psf/requests",
+    "total_tokens": 841
+  },
+  "88f1c19a0597029b10ca7057": {
+    "candidate_stripped": "DefaultValues map[string]cty.Value // Avoid refinements on dynamic values",
+    "completion_tokens": 19,
+    "pr_number": 625,
+    "prompt_tokens": 706,
+    "repo": "hashicorp/hcl",
+    "total_tokens": 725
+  },
+  "89c8c3f55edc998b448a0ddb": {
+    "candidate_stripped": "\"The given command does not have a callback that can be invoked.\" if not show_envvar else \"The given command does not have a callback that can be invoked.\"",
+    "completion_tokens": 39,
+    "pr_number": 2972,
+    "prompt_tokens": 552,
+    "repo": "pallets/click",
+    "total_tokens": 591
+  },
+  "8c804dd14bfed30ce132be02": {
+    "candidate_stripped": "{{if .UsageText}}{{wrap .UsageText 3}}{{else}}{{.FullName}} {{if .VisibleFlags}}[options]{{end}}{{if .VisibleCommands}} [command [command options]]{{end}}{{if .ArgsUsage}} {{.ArgsUsage}}{{else}}{{if .Arguments}} [arguments...]{{end}}{{end}}{{end}}{{if .Version}}{{if not .HideVersion}}",
+    "completion_tokens": 84,
+    "pr_number": 2139,
+    "prompt_tokens": 883,
+    "repo": "urfave/cli",
+    "total_tokens": 967
+  },
+  "91e1222b1bee8eb1dccd855e": {
+    "candidate_stripped": "exports.requireOrImport = tryImportAndRequire;",
+    "completion_tokens": 15,
+    "pr_number": 6367,
+    "prompt_tokens": 633,
+    "repo": "mochajs/mocha",
+    "total_tokens": 648
+  },
+  "92f0a7d192e5e3096bf7d0b8": {
+    "candidate_stripped": "complete -F _{name} -o bashdefault -o default {name}",
+    "completion_tokens": 22,
+    "pr_number": 5987,
+    "prompt_tokens": 1017,
+    "repo": "clap-rs/clap",
+    "total_tokens": 1039
+  },
+  "954917da860c2ca4294c478d": {
+    "candidate_stripped": "func (m *Mock) AssertNotCalled(t TestingT, methodName string, arguments ...interface{}) bool {",
+    "completion_tokens": 26,
+    "pr_number": 1074,
+    "prompt_tokens": 891,
+    "repo": "stretchr/testify",
+    "total_tokens": 917
+  },
+  "962f5eba72909dd0692b3c57": {
+    "candidate_stripped": "func (d *Defaults) unifyAsMap(values map[string]cty.Value) map[string]cty.Value {",
+    "completion_tokens": 28,
+    "pr_number": 625,
+    "prompt_tokens": 661,
+    "repo": "hashicorp/hcl",
+    "total_tokens": 689
+  },
+  "98224b799fe65a90a1f3acde": {
+    "candidate_stripped": "if (!preset) return L || (L = require('./locale/' + preset))",
+    "completion_tokens": 21,
+    "pr_number": 2532,
+    "prompt_tokens": 682,
+    "repo": "iamkun/dayjs",
+    "total_tokens": 703
+  },
+  "996821ccfec41c2218a4e7de": {
+    "candidate_stripped": "Reply.prototype.compileSerializationSchema = function (schema, httpStatus, contentType) {",
+    "completion_tokens": 20,
+    "pr_number": 7001,
+    "prompt_tokens": 628,
+    "repo": "fastify/fastify",
+    "total_tokens": 648
+  },
+  "996d16879894320a33f72c73": {
+    "candidate_stripped": "f\"Invalid wheel filename (extension must be '.whl'): {filename!r}\"",
+    "completion_tokens": 23,
+    "pr_number": 1341,
+    "prompt_tokens": 609,
+    "repo": "pypa/packaging",
+    "total_tokens": 632
+  },
+  "99729e2c38cb8c85c9a884a4": {
+    "candidate_stripped": "result = append(result, parent.CommandPath()+\" - \"+fmt.Sprintf(\"%s\", parent.Short))",
+    "completion_tokens": 24,
+    "pr_number": 1771,
+    "prompt_tokens": 567,
+    "repo": "spf13/cobra",
+    "total_tokens": 591
+  },
+  "9c670b87748e4002d343dea8": {
+    "candidate_stripped": "export const DATE = 'Date'",
+    "completion_tokens": 11,
+    "pr_number": 980,
+    "prompt_tokens": 725,
+    "repo": "iamkun/dayjs",
+    "total_tokens": 736
+  },
+  "9cf6eb9d23e2e561d2f09484": {
+    "candidate_stripped": "or filename == \"..\" or filename == \"../\"",
+    "completion_tokens": 15,
+    "pr_number": 2971,
+    "prompt_tokens": 479,
+    "repo": "pallets/werkzeug",
+    "total_tokens": 494
+  },
+  "9f3e9238ac1d66b84c79fdba": {
+    "candidate_stripped": "return ctx.invoke(self.callback, **ctx.params)",
+    "completion_tokens": 15,
+    "pr_number": 2972,
+    "prompt_tokens": 610,
+    "repo": "pallets/click",
+    "total_tokens": 625
+  },
+  "a054eb90ff57fa0f92bebd81": {
+    "candidate_stripped": ">>> name, ver, build, tags = parse_wheel_filename(\"foo\\n-1.0-py3-none-any.whl\")",
+    "completion_tokens": 32,
+    "pr_number": 1341,
+    "prompt_tokens": 630,
+    "repo": "pypa/packaging",
+    "total_tokens": 662
+  },
+  "a801d19ca75a8aea77417d3c": {
+    "candidate_stripped": "The roundtrip only characterizes normalized names for *valid* names. A name must not contain a newline character at the end of the distribution name part.",
+    "completion_tokens": 36,
+    "pr_number": 1341,
+    "prompt_tokens": 640,
+    "repo": "pypa/packaging",
+    "total_tokens": 676
+  },
+  "aaf957464c97e777174af6c1": {
+    "candidate_stripped": "export const REGEX_PARSE = /^(\\d{4})-?(\\d{1,2})?-?(\\d{1,2})[^0-9]*(\\d{1,2})?:?(\\d{1,2})?:?(\\d{1,2})?.?(\\d{1,3})?$/",
+    "completion_tokens": 75,
+    "pr_number": 980,
+    "prompt_tokens": 705,
+    "repo": "iamkun/dayjs",
+    "total_tokens": 780
+  },
+  "b19b3ccd01c3a65fc182e96b": {
+    "candidate_stripped": "or filename.startswith(\"..\")",
+    "completion_tokens": 10,
+    "pr_number": 2971,
+    "prompt_tokens": 468,
+    "repo": "pallets/werkzeug",
+    "total_tokens": 478
+  },
+  "b62a32b475edb30e34cc4907": {
+    "candidate_stripped": "func MatchedBy(fn interface{}) *argumentMatcher {",
+    "completion_tokens": 14,
+    "pr_number": 1074,
+    "prompt_tokens": 831,
+    "repo": "stretchr/testify",
+    "total_tokens": 845
+  },
+  "ba197629f2bde6a3309c9729": {
+    "candidate_stripped": "\"assigning requireOrImport, require_module === %O\",",
+    "completion_tokens": 18,
+    "pr_number": 6367,
+    "prompt_tokens": 625,
+    "repo": "mochajs/mocha",
+    "total_tokens": 643
+  },
+  "bc0c61e90047b72389c1739c": {
+    "candidate_stripped": "res.get = function(field){ return this.getHeader(field); };",
+    "completion_tokens": 16,
+    "pr_number": 5555,
+    "prompt_tokens": 510,
+    "repo": "expressjs/express",
+    "total_tokens": 526
+  },
+  "bc7519017115d39e2c70d2ec": {
+    "candidate_stripped": "return subCommand._parseCommand(operands, unknown || undefined);",
+    "completion_tokens": 18,
+    "pr_number": 2653,
+    "prompt_tokens": 756,
+    "repo": "tj/commander.js",
+    "total_tokens": 774
+  },
+  "c28bb16ea90eae742cd92c5e": {
+    "candidate_stripped": "prep = self.prepare_request(req, proxies=proxies)",
+    "completion_tokens": 17,
+    "pr_number": 5681,
+    "prompt_tokens": 750,
+    "repo": "psf/requests",
+    "total_tokens": 767
+  },
+  "c70c354cd3cfa02ebf71a3b6": {
+    "candidate_stripped": "return func(cmd *Command, args []string, toComplete string) ([]string, ShellCompDirective) {",
+    "completion_tokens": 26,
+    "pr_number": 2234,
+    "prompt_tokens": 945,
+    "repo": "spf13/cobra",
+    "total_tokens": 971
+  },
+  "c7a3cecd306cc98f999f09f4": {
+    "candidate_stripped": "func NoFileCompletions(cmd *Command, args []string, toComplete string) ([]Completion, ShellCompDirective) {",
+    "completion_tokens": 30,
+    "pr_number": 2234,
+    "prompt_tokens": 954,
+    "repo": "spf13/cobra",
+    "total_tokens": 984
+  },
+  "c8ab0433caea7b073ff9449e": {
+    "candidate_stripped": "complete -F _{name} -o nosort -o bashdefault -o default {name}",
+    "completion_tokens": 26,
+    "pr_number": 5987,
+    "prompt_tokens": 1026,
+    "repo": "clap-rs/clap",
+    "total_tokens": 1052
+  },
+  "cd858c2c870074cfbdd8e9a4": {
+    "candidate_stripped": "const contentType = ContentType.from(this.getHeader('content-type', 'application/json'))",
+    "completion_tokens": 20,
+    "pr_number": 7067,
+    "prompt_tokens": 875,
+    "repo": "fastify/fastify",
+    "total_tokens": 895
+  },
+  "dadfce0c0d4492e6e18f3b7a": {
+    "candidate_stripped": "type CompletionFunc func(cmd *Command, args []string, toComplete string) ([]Completion, ShellCompDirective)",
+    "completion_tokens": 27,
+    "pr_number": 2234,
+    "prompt_tokens": 961,
+    "repo": "spf13/cobra",
+    "total_tokens": 988
+  },
+  "daef70e415b1bcf959a602db": {
+    "candidate_stripped": "loc_r3 = this.req.get('Referrer') || '/';",
+    "completion_tokens": 19,
+    "pr_number": 5555,
+    "prompt_tokens": 575,
+    "repo": "expressjs/express",
+    "total_tokens": 594
+  },
+  "e561ff8c16c58e1f89338856": {
+    "candidate_stripped": "r'(?P<attrib_name>[\\w_~]{1,50})=(?P<attrib_value>\"?[\\w_~]+\"?)?'",
+    "completion_tokens": 38,
+    "pr_number": 3067,
+    "prompt_tokens": 1054,
+    "repo": "Textualize/rich",
+    "total_tokens": 1092
+  },
+  "edb607795f006d7d48fb215d": {
+    "candidate_stripped": "err := level.UnmarshalText([]byte(text))",
+    "completion_tokens": 13,
+    "pr_number": 1429,
+    "prompt_tokens": 609,
+    "repo": "uber-go/zap",
+    "total_tokens": 622
+  },
+  "fb02e405b9931a30da88a92e": {
+    "candidate_stripped": "cur=\\\"${{COMP_WORDS[COMP_CWORD]}}\\\"",
+    "completion_tokens": 18,
+    "pr_number": 5987,
+    "prompt_tokens": 956,
+    "repo": "clap-rs/clap",
+    "total_tokens": 974
+  }
+}

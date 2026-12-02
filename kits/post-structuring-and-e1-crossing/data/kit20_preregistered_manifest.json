@@ -1,0 +1,2380 @@
+{
+  "kit_id": "kits/post-structuring-and-e1-crossing",
+  "protocol_id": "E1-E3-SAP-F10-v1",
+  "schema": "openie.kit20.preregistration.v1",
+  "track_a_paired_structuring": {
+    "hypotheses": [
+      "SAP-F10",
+      "RFU-F2"
+    ],
+    "modules": [
+      {
+        "beachhead_module": "src/naive/datetime/mod.rs",
+        "language": "rust",
+        "pr_count": 9,
+        "prs": [
+          {
+            "base_oid": "e602b4c83bcdca3e44c79af3b4ca907cbd75ab7e",
+            "changed_nonblank_loc": 102,
+            "code_files": [
+              "src/datetime/mod.rs",
+              "src/naive/datetime/mod.rs",
+              "src/naive/time/mod.rs",
+              "src/oldtime.rs"
+            ],
+            "impl_patch_blake3": "e7f930c8d3cf1943381b823ebb83b60126954f8c2ad9d1143f7d7a76dbdea685",
+            "merge_commit_oid": "a9fb2cc131a9989200ffae5855b851bc5870427e",
+            "merged_at": "2023-08-29T11:18:15Z",
+            "pr_number": 1229,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "src/datetime/tests.rs",
+              "src/naive/datetime/tests.rs",
+              "src/naive/time/tests.rs"
+            ]
+          },
+          {
+            "base_oid": "46ad2c2b2c901eb20e43a7fca025aac02605bda4",
+            "changed_nonblank_loc": 19,
+            "code_files": [
+              "src/naive/datetime/mod.rs"
+            ],
+            "impl_patch_blake3": "e8968ac34df1d810cbd4ffaf6d94c6900c37d3579a28133aeb4c2581d6deedca",
+            "merge_commit_oid": "2afdde8f7f23f087b5027662e2882dba0663fef7",
+            "merged_at": "2023-09-15T12:51:11Z",
+            "pr_number": 1294,
+            "rung": "L3_single_hunk_large",
+            "test_files": [
+              "src/datetime/tests.rs"
+            ]
+          },
+          {
+            "base_oid": "6f3ab9dd5a5120871ccb524fb6d0eb697645eab1",
+            "changed_nonblank_loc": 35,
+            "code_files": [
+              "src/duration.rs",
+              "src/naive/datetime/mod.rs"
+            ],
+            "impl_patch_blake3": "7acaec57db2ad914ce22759b46b4217f7a172fa5a09dc6547e4263c770ba8c9a",
+            "merge_commit_oid": "e1a9494e24b24d4c754aa889a4be6f386ad37d16",
+            "merged_at": "2023-11-24T08:38:25Z",
+            "pr_number": 1357,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "src/naive/datetime/tests.rs"
+            ]
+          },
+          {
+            "base_oid": "5aaf74235778120b5984b46ced47478c1431d9a0",
+            "changed_nonblank_loc": 1574,
+            "code_files": [
+              "src/datetime/mod.rs",
+              "src/datetime/serde.rs",
+              "src/format/formatting.rs",
+              "src/format/mod.rs",
+              "src/format/parsed.rs",
+              "src/format/scan.rs",
+              "src/lib.rs",
+              "src/month.rs",
+              "src/naive/date.rs",
+              "src/naive/datetime/mod.rs",
+              "src/naive/internals.rs",
+              "src/naive/isoweek.rs",
+              "src/naive/time/mod.rs",
+              "src/offset/fixed.rs",
+              "src/offset/local/mod.rs",
+              "src/offset/mod.rs",
+              "src/offset/utc.rs",
+              "src/round.rs",
+              "src/time_delta.rs",
+              "src/weekday.rs"
+            ],
+            "impl_patch_blake3": "a584df4c75a6195f8888f8c2cabd7c21c023c7735962b2c1faf2b63119b76bc0",
+            "merge_commit_oid": "58f1f37293921513ef48201ad01f54cb1f0d6d95",
+            "merged_at": "2024-01-26T10:21:49Z",
+            "pr_number": 1387,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "src/datetime/tests.rs",
+              "src/naive/datetime/tests.rs",
+              "src/naive/time/tests.rs"
+            ]
+          },
+          {
+            "base_oid": "245858bf91331b5e7273059b47ebf9d4bdbfac5c",
+            "changed_nonblank_loc": 87,
+            "code_files": [
+              "src/error.rs",
+              "src/format/parsed.rs",
+              "src/lib.rs",
+              "src/naive/date/mod.rs",
+              "src/naive/datetime/mod.rs",
+              "src/naive/internals.rs",
+              "src/offset/local/windows.rs",
+              "src/offset/mod.rs",
+              "src/traits.rs"
+            ],
+            "impl_patch_blake3": "7bfbfc51bd1c4eef7be205921504385fc6710267ba93a08c2fae52118a033e61",
+            "merge_commit_oid": "8c5425d2a06029042fae8ced05685fb3a4350a13",
+            "merged_at": "2024-02-16T18:59:34Z",
+            "pr_number": 1444,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "src/naive/date/tests.rs"
+            ]
+          },
+          {
+            "base_oid": "a7cfa8ca4ec5098973073592699e276e34e35dc1",
+            "changed_nonblank_loc": 39,
+            "code_files": [
+              "src/naive/date/mod.rs",
+              "src/naive/datetime/mod.rs"
+            ],
+            "impl_patch_blake3": "b0b2a7862bcf4e64da156b44cbb7c18a669caac4af9b790fe1e772bd00b78c57",
+            "merge_commit_oid": "4d63ace4d44a48248bc30802b253272efaf7e27a",
+            "merged_at": "2024-02-29T12:14:51Z",
+            "pr_number": 1470,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "src/naive/date/tests.rs"
+            ]
+          },
+          {
+            "base_oid": "2e4e6ed25c91274b16d6238d3c05ceb9ab5da76c",
+            "changed_nonblank_loc": 77,
+            "code_files": [
+              "src/datetime/mod.rs",
+              "src/naive/date/mod.rs",
+              "src/naive/datetime/mod.rs"
+            ],
+            "impl_patch_blake3": "446caf016ac968496c62271de0651fd84495d544aa078e04252b2520434699e1",
+            "merge_commit_oid": "ceeb2894d9cb4a633595a779c71ea322cd9dcb20",
+            "merged_at": "2024-03-12T09:27:29Z",
+            "pr_number": 1466,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "src/naive/date/tests.rs"
+            ]
+          },
+          {
+            "base_oid": "ed5717dcb6953602a0433b0d4979adfe9efd7eb8",
+            "changed_nonblank_loc": 52,
+            "code_files": [
+              "src/naive/date/mod.rs",
+              "src/naive/datetime/mod.rs"
+            ],
+            "impl_patch_blake3": "a6a767670007e5142b658be43716a83f6b5c007c80d56e176194d151fbfb4405",
+            "merge_commit_oid": "d5b0e710be41ab81633316f10668850cc6fdd108",
+            "merged_at": "2024-03-13T13:41:53Z",
+            "pr_number": 1513,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "src/naive/date/tests.rs"
+            ]
+          },
+          {
+            "base_oid": "dc3a69f7e581d6a2f53da82680c9c4f709f2d875",
+            "changed_nonblank_loc": 35,
+            "code_files": [
+              "src/datetime/mod.rs",
+              "src/naive/date/mod.rs",
+              "src/naive/datetime/mod.rs",
+              "src/offset/mod.rs"
+            ],
+            "impl_patch_blake3": "b4305cc1bf556d42184952e230b7dcfda04c4ac7f734e92d52d863347de8c1c7",
+            "merge_commit_oid": "0fa2a7f47c8a3f8682759a1a34cf937721210715",
+            "merged_at": "2024-03-14T19:44:15Z",
+            "pr_number": 1514,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "src/naive/date/tests.rs",
+              "src/naive/datetime/tests.rs"
+            ]
+          }
+        ],
+        "repo": "chronotope/chrono",
+        "stratum": "S1_rust"
+      },
+      {
+        "beachhead_module": "src/iter/mod.rs",
+        "language": "rust",
+        "pr_count": 6,
+        "prs": [
+          {
+            "base_oid": "6ec07540a34b503b1194d07424861b9844781153",
+            "changed_nonblank_loc": 543,
+            "code_files": [
+              "src/collections/binary_heap.rs",
+              "src/collections/hash_map.rs",
+              "src/collections/hash_set.rs",
+              "src/collections/mod.rs",
+              "src/collections/vec_deque.rs",
+              "src/iter/mod.rs",
+              "src/lib.rs",
+              "src/math.rs",
+              "src/prelude.rs",
+              "src/string.rs",
+              "src/vec.rs"
+            ],
+            "impl_patch_blake3": "3f5876f3a4afd41a79a236b4bed9da21ba76e08e283ca567628d8999a2a09ea8",
+            "merge_commit_oid": "4a26ac43a7a995870b9b9a737c1d8e3960e0e335",
+            "merged_at": "2020-09-15T19:36:44Z",
+            "pr_number": 787,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/debug.rs"
+            ]
+          },
+          {
+            "base_oid": "8c9ada2e0ad194692ccf9b75f4e36f356591ed4f",
+            "changed_nonblank_loc": 443,
+            "code_files": [
+              "src/compile_fail/must_use.rs",
+              "src/iter/flat_map.rs",
+              "src/iter/flat_map_iter.rs",
+              "src/iter/flatten.rs",
+              "src/iter/flatten_iter.rs",
+              "src/iter/mod.rs"
+            ],
+            "impl_patch_blake3": "9937bcc21bec64f18f9a8943ce8de4ed347a4158258dacd791f7ea32e24d8e58",
+            "merge_commit_oid": "ab4b6b1b69ea1a911a5038a901d8c5504e38f9de",
+            "merged_at": "2020-09-29T20:34:25Z",
+            "pr_number": 786,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/clones.rs",
+              "tests/debug.rs"
+            ]
+          },
+          {
+            "base_oid": "ab4b6b1b69ea1a911a5038a901d8c5504e38f9de",
+            "changed_nonblank_loc": 145,
+            "code_files": [
+              "src/compile_fail/must_use.rs",
+              "src/iter/mod.rs",
+              "src/iter/positions.rs"
+            ],
+            "impl_patch_blake3": "2a71a1f1d170d0fb83e294b0f6c6a148ba774e6e786e737401ade17cfc3e26db",
+            "merge_commit_oid": "dd85a2748b065e4a69846098c288d490e6c5d4ce",
+            "merged_at": "2020-09-29T20:41:38Z",
+            "pr_number": 788,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/clones.rs",
+              "tests/debug.rs"
+            ]
+          },
+          {
+            "base_oid": "a0d0a5075aad446d0652793638342d441fd7baf4",
+            "changed_nonblank_loc": 381,
+            "code_files": [
+              "src/iter/mod.rs",
+              "src/iter/skip_any_while.rs",
+              "src/iter/take_any_while.rs"
+            ],
+            "impl_patch_blake3": "2cab49790958451c58c6e158e200878efa438f6710f47d4f1af8851f336f151b",
+            "merge_commit_oid": "4a2de5922ec9b2c4e33824e95cd0006232c750cf",
+            "merged_at": "2023-02-24T01:25:57Z",
+            "pr_number": 1024,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/clones.rs",
+              "tests/debug.rs"
+            ]
+          },
+          {
+            "base_oid": "89f885d510a088af51162f035b57a40ace1876e5",
+            "changed_nonblank_loc": 382,
+            "code_files": [
+              "rayon-demo/src/find/mod.rs",
+              "src/compile_fail/must_use.rs",
+              "src/iter/blocks.rs",
+              "src/iter/mod.rs",
+              "src/iter/test.rs"
+            ],
+            "impl_patch_blake3": "5d5246fcf6cbcdc31f941521c08ed0669090a0615744b6c9579f7113f2946491",
+            "merge_commit_oid": "bacd468521512a33898126489ba3ca63aea4a2f1",
+            "merged_at": "2024-02-27T01:25:01Z",
+            "pr_number": 831,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/clones.rs",
+              "tests/debug.rs"
+            ]
+          },
+          {
+            "base_oid": "931949693978fc3ac957e0dbd532ff4d12b54148",
+            "changed_nonblank_loc": 140,
+            "code_files": [
+              "rayon-core/src/join/test.rs",
+              "rayon-core/src/scope/test.rs",
+              "rayon-demo/src/find/mod.rs",
+              "rayon-demo/src/life/mod.rs",
+              "rayon-demo/src/mergesort/mod.rs",
+              "rayon-demo/src/nbody/nbody.rs",
+              "rayon-demo/src/nbody/visualize.rs",
+              "rayon-demo/src/quicksort/mod.rs",
+              "rayon-demo/src/sort.rs",
+              "src/iter/mod.rs",
+              "src/iter/test.rs",
+              "src/slice/sort.rs",
+              "src/slice/test.rs"
+            ],
+            "impl_patch_blake3": "56b666b0a932098af6d9d8760450d37b2119c669e8cb124c8c5297c1d185c0d5",
+            "merge_commit_oid": "7690616efd030b7fed725d1876695d71738188a7",
+            "merged_at": "2025-04-10T00:17:55Z",
+            "pr_number": 1244,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/sort-panic-safe.rs",
+              "tests/str.rs"
+            ]
+          }
+        ],
+        "repo": "rayon-rs/rayon",
+        "stratum": "S1_rust"
+      },
+      {
+        "beachhead_module": "src/attr/_make.py",
+        "language": "python",
+        "pr_count": 9,
+        "prs": [
+          {
+            "base_oid": "f590f44cfd43fbba0eb3c6747fa0f635f8f7affa",
+            "changed_nonblank_loc": 12,
+            "code_files": [
+              "src/attr/_make.py"
+            ],
+            "impl_patch_blake3": "40ec3650c83ee083b5596c392680bc6bad04dfe963f0d5906c00acd049cede04",
+            "merge_commit_oid": "d9ed5937fe0c2621c53e53e8c7a5ff4bd559de65",
+            "merged_at": "2024-03-16T15:58:34Z",
+            "pr_number": 1263,
+            "rung": "L3_multi_hunk_single_file",
+            "test_files": [
+              "tests/test_make.py"
+            ]
+          },
+          {
+            "base_oid": "82a14627fddbd0b2d802fbc574fa3b1ef010a801",
+            "changed_nonblank_loc": 8,
+            "code_files": [
+              "src/attr/_make.py"
+            ],
+            "impl_patch_blake3": "e5544b20d160d810c6bcadec828b701bf3dc2fc03c2608c574bb5de57588b48e",
+            "merge_commit_oid": "88e2896ca9351cd48711bd320571a832ae122cd5",
+            "merged_at": "2024-04-02T05:00:29Z",
+            "pr_number": 1253,
+            "rung": "L3_single_hunk_large",
+            "test_files": [
+              "tests/test_slots.py"
+            ]
+          },
+          {
+            "base_oid": "c83de6ae90d43280df63baa729d50d06826b3462",
+            "changed_nonblank_loc": 7,
+            "code_files": [
+              "src/attr/_make.py"
+            ],
+            "impl_patch_blake3": "20c728e2b4211f4ef1e7a38a0536d316f0d6dbf69d8c08c52f08a7d1ea7b26ad",
+            "merge_commit_oid": "edcaf04a4d6b1b92996de668af9f6fea266efba2",
+            "merged_at": "2024-07-13T10:55:03Z",
+            "pr_number": 1285,
+            "rung": "L3_single_hunk_large",
+            "test_files": [
+              "tests/test_make.py"
+            ]
+          },
+          {
+            "base_oid": "689a0e64012d1e576ebd99e786a254bc537582c6",
+            "changed_nonblank_loc": 12,
+            "code_files": [
+              "src/attr/_make.py"
+            ],
+            "impl_patch_blake3": "42d5d9e68b9561577dde873ff60d508e66eaa05764271b7b347a718082995021",
+            "merge_commit_oid": "09161fc9181bf94aa3bbc5509c663d736a9553dc",
+            "merged_at": "2024-08-03T11:31:53Z",
+            "pr_number": 1319,
+            "rung": "L3_single_hunk_large",
+            "test_files": [
+              "tests/test_make.py"
+            ]
+          },
+          {
+            "base_oid": "dbb25ce34787a30e2ffa65685f6c689a269c3521",
+            "changed_nonblank_loc": 46,
+            "code_files": [
+              "src/attr/_make.py",
+              "src/attr/_next_gen.py",
+              "src/attr/validators.py"
+            ],
+            "impl_patch_blake3": "6ed1be5cc8c041f613a0fe704418558cea75403e87fbd430982f5781a35c931a",
+            "merge_commit_oid": "bde3f58cfe7bfe29e8dbf3fa8b86e819fe7a93e4",
+            "merged_at": "2024-08-03T13:19:21Z",
+            "pr_number": 1323,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/test_dunders.py",
+              "tests/test_functional.py",
+              "tests/test_make.py",
+              "tests/test_slots.py",
+              "tests/utils.py"
+            ]
+          },
+          {
+            "base_oid": "f520d9a89f1fde6fdc5310ffe6c5d4c7467fb10b",
+            "changed_nonblank_loc": 16,
+            "code_files": [
+              "src/attr/_compat.py",
+              "src/attr/_make.py"
+            ],
+            "impl_patch_blake3": "825853b30e8f903aebfddf3761630247af29d3dfbc175e4ad54c9777d3195d7e",
+            "merge_commit_oid": "7373d88f9bef8a2ff70972f81e8d8b9dfb7c5653",
+            "merged_at": "2024-08-06T11:37:35Z",
+            "pr_number": 1329,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/test_3rd_party.py",
+              "tests/test_annotations.py",
+              "tests/test_make.py",
+              "tests/test_slots.py"
+            ]
+          },
+          {
+            "base_oid": "53e632c5218b729da6ac37a35b4b68379dc18999",
+            "changed_nonblank_loc": 35,
+            "code_files": [
+              "src/attr/_make.py",
+              "src/attr/setters.py"
+            ],
+            "impl_patch_blake3": "d8d1e265277b9d1dbda5adc3701d332b79bcd9d98a8a8521d8111833ecc6a1cc",
+            "merge_commit_oid": "6fda0a4e086b56d7058855e4c15112c8f58de74c",
+            "merged_at": "2024-08-06T11:49:43Z",
+            "pr_number": 1328,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/test_converters.py",
+              "tests/test_setattr.py"
+            ]
+          },
+          {
+            "base_oid": "2a76643e36aa7e07d13f9438857a7cff48b4a1d6",
+            "changed_nonblank_loc": 21,
+            "code_files": [
+              "src/attr/_make.py"
+            ],
+            "impl_patch_blake3": "69016ca27959bcb7fd77d2b8f954b0ecfd364b586895c6708f0e5fbc18a90ab5",
+            "merge_commit_oid": "1e07f46897488350bb44ed88f1c70d4d7461dde0",
+            "merged_at": "2024-12-10T06:10:11Z",
+            "pr_number": 1380,
+            "rung": "L3_multi_hunk_single_file",
+            "test_files": [
+              "tests/test_annotations.py",
+              "tests/test_converters.py"
+            ]
+          },
+          {
+            "base_oid": "75723b7720952ac0a4c7d3e277b6714ba55ded18",
+            "changed_nonblank_loc": 5,
+            "code_files": [
+              "src/attr/_make.py"
+            ],
+            "impl_patch_blake3": "f0c554e0b104d6c368ea0baef36036412f1c9ef6b5e387687722b7fc3d20c628",
+            "merge_commit_oid": "e048efcb395443608d184a149c0adbca166cb833",
+            "merged_at": "2025-02-09T07:31:05Z",
+            "pr_number": 1401,
+            "rung": "L3_multi_hunk_single_file",
+            "test_files": [
+              "tests/test_hooks.py"
+            ]
+          }
+        ],
+        "repo": "python-attrs/attrs",
+        "stratum": "S2_python"
+      },
+      {
+        "beachhead_module": "src/flask/app.py",
+        "language": "python",
+        "pr_count": 8,
+        "prs": [
+          {
+            "base_oid": "bd56d19b167822a9a23e2e9e2a07ccccc36baa8d",
+            "changed_nonblank_loc": 28,
+            "code_files": [
+              "src/flask/__init__.py",
+              "src/flask/app.py",
+              "src/flask/helpers.py"
+            ],
+            "impl_patch_blake3": "f4a5c01cd7064966b51687d94b5642c564b8101c0266f482d11d4cae7edfc4df",
+            "merge_commit_oid": "542cf30e48881e9e206ec03c507335e5806d127d",
+            "merged_at": "2022-05-11T16:22:20Z",
+            "pr_number": 4575,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/test_helpers.py"
+            ]
+          },
+          {
+            "base_oid": "979e0adbacfb3c5cc1ac678b4ef5373dadde83d3",
+            "changed_nonblank_loc": 46,
+            "code_files": [
+              "src/flask/app.py",
+              "src/flask/ctx.py",
+              "src/flask/globals.py",
+              "src/flask/helpers.py",
+              "src/flask/templating.py",
+              "src/flask/testing.py"
+            ],
+            "impl_patch_blake3": "40397943e6ec0da94639a383ae2c49ba2a9467e60ee0da8698ccffd6331e8ef3",
+            "merge_commit_oid": "5775d1e9b1a031c7bc3bf1463acb3289594ab3e4",
+            "merged_at": "2022-07-09T12:44:53Z",
+            "pr_number": 4685,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/test_testing.py"
+            ]
+          },
+          {
+            "base_oid": "b7c1290528f907c9f41afcdfd33a2227c73e26d3",
+            "changed_nonblank_loc": 1,
+            "code_files": [
+              "src/flask/app.py"
+            ],
+            "impl_patch_blake3": "70694b3f4e34609d500dfa8c815f5d44059d3524a819b8466b14fe3838029c8b",
+            "merge_commit_oid": "438edcdf01c392619449a6bdbb18f6cf72ef7bb9",
+            "merged_at": "2023-09-30T14:25:31Z",
+            "pr_number": 5264,
+            "rung": "L0_L1_single_statement",
+            "test_files": [
+              "tests/test_helpers.py"
+            ]
+          },
+          {
+            "base_oid": "6f2014d353d514e404c1f40e8f0a24e2bf62b941",
+            "changed_nonblank_loc": 10,
+            "code_files": [
+              "src/flask/app.py",
+              "src/flask/sessions.py"
+            ],
+            "impl_patch_blake3": "dc36c19edaed3fe5bec5a9e6d5aef1d17b470fa2758f2705efdd8ed6c8857041",
+            "merge_commit_oid": "ce08bc704e24c01582052f5c544fae181d08386f",
+            "merged_at": "2024-11-01T23:26:38Z",
+            "pr_number": 5499,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/test_basic.py"
+            ]
+          },
+          {
+            "base_oid": "07c7d5730a2685ef2281cc635e289685e5c3d478",
+            "changed_nonblank_loc": 37,
+            "code_files": [
+              "src/flask/app.py"
+            ],
+            "impl_patch_blake3": "77d2815a9d6a38cce82faab66f3f3c1251e7c3e3fb45bd2bc879f05bbef7d654",
+            "merge_commit_oid": "10bdf61a0f751f3cb000f8f8ac5ac5b4bb535677",
+            "merged_at": "2024-11-12T18:13:39Z",
+            "pr_number": 5634,
+            "rung": "L3_single_hunk_large",
+            "test_files": [
+              "tests/test_basic.py",
+              "tests/test_blueprints.py"
+            ]
+          },
+          {
+            "base_oid": "10bdf61a0f751f3cb000f8f8ac5ac5b4bb535677",
+            "changed_nonblank_loc": 6,
+            "code_files": [
+              "src/flask/app.py"
+            ],
+            "impl_patch_blake3": "9ac97a697879bab462c3844d0e6456dd1f21666443d901f8a06c01a26a90a5a7",
+            "merge_commit_oid": "7b21d43d4c763b874bc86d4c2d69a48ee492dc22",
+            "merged_at": "2024-11-13T05:03:23Z",
+            "pr_number": 5637,
+            "rung": "L3_multi_hunk_single_file",
+            "test_files": [
+              "tests/test_request.py"
+            ]
+          },
+          {
+            "base_oid": "7b0088693ece1bd3a9238a6fdf56ed8df7a4d43b",
+            "changed_nonblank_loc": 61,
+            "code_files": [
+              "src/flask/app.py",
+              "src/flask/ctx.py",
+              "src/flask/helpers.py"
+            ],
+            "impl_patch_blake3": "a0eeffe72afbfff7a7f4c1b685ece896bf7b957b881f757b05522632d42333b1",
+            "merge_commit_oid": "c34d6e81fd8e405e6d4178bf24b364918811ef17",
+            "merged_at": "2026-02-20T04:00:34Z",
+            "pr_number": 5928,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/test_appctx.py",
+              "tests/test_basic.py",
+              "tests/test_blueprints.py",
+              "tests/test_helpers.py",
+              "tests/test_testing.py"
+            ]
+          },
+          {
+            "base_oid": "514fc6b3e8402e4c646d5284e97a4f0ab50a7c4b",
+            "changed_nonblank_loc": 13,
+            "code_files": [
+              "src/flask/app.py",
+              "src/flask/testing.py"
+            ],
+            "impl_patch_blake3": "abc340d016db51f2a97b12fce1e54b1ca4be1bd29e7c97c988474eff2ce419d1",
+            "merge_commit_oid": "05e9c6bd630ecf4ec0ec884b1fc7901663737bc7",
+            "merged_at": "2026-08-11T19:48:41Z",
+            "pr_number": 6096,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/test_basic.py",
+              "tests/test_testing.py"
+            ]
+          }
+        ],
+        "repo": "pallets/flask",
+        "stratum": "S2_python"
+      },
+      {
+        "beachhead_module": "lib/command.js",
+        "language": "ts_js",
+        "pr_count": 10,
+        "prs": [
+          {
+            "base_oid": "a0ca1bd4722b8459c7d6bab426c283c63c39bb68",
+            "changed_nonblank_loc": 16,
+            "code_files": [
+              "lib/command.js"
+            ],
+            "impl_patch_blake3": "4df3ca662f2b51adaec69166a3a23b8eff1032bb8a815902592b9af9a4dfb822",
+            "merge_commit_oid": "5aaca0d666271f56fcc79044391765db527123f2",
+            "merged_at": "2023-10-07T21:26:49Z",
+            "pr_number": 2023,
+            "rung": "L3_single_hunk_large",
+            "test_files": [
+              "tests/command.executableSubcommand.signals.test.js",
+              "tests/fixtures/pm",
+              "tests/fixtures/pm-fail.js",
+              "tests/fixtures/pm-terminate.js"
+            ]
+          },
+          {
+            "base_oid": "d90e81eddf9fbef9f265c3f05be93836b809f629",
+            "changed_nonblank_loc": 25,
+            "code_files": [
+              "lib/command.js"
+            ],
+            "impl_patch_blake3": "86ced4ad31870bc7423f928088f36123783a4384f072893999406c30bf1281bd",
+            "merge_commit_oid": "b96af407cd7980aa9cd6d0a08c793a8c09122cee",
+            "merged_at": "2023-11-01T07:45:53Z",
+            "pr_number": 2055,
+            "rung": "L3_multi_hunk_single_file",
+            "test_files": [
+              "tests/options.registerClash.test.js"
+            ]
+          },
+          {
+            "base_oid": "b96af407cd7980aa9cd6d0a08c793a8c09122cee",
+            "changed_nonblank_loc": 32,
+            "code_files": [
+              "lib/command.js"
+            ],
+            "impl_patch_blake3": "94e9150cfb9e538b1d9443166b165d3c4dbce1bb14d752d61e0e132a52370b7e",
+            "merge_commit_oid": "1d3dd47d76375c9f5595a3510db65c8c2fa1e035",
+            "merged_at": "2023-11-04T21:50:24Z",
+            "pr_number": 2059,
+            "rung": "L3_multi_hunk_single_file",
+            "test_files": [
+              "tests/command.registerClash.test.js"
+            ]
+          },
+          {
+            "base_oid": "b0f789fa0aa6ca46ac1574f9b75710dd397b84f6",
+            "changed_nonblank_loc": 506,
+            "code_files": [
+              "index.js",
+              "lib/argument.js",
+              "lib/command.js",
+              "lib/help.js",
+              "lib/option.js",
+              "typings/index.d.ts",
+              "typings/index.test-d.ts"
+            ],
+            "impl_patch_blake3": "3a2a2eeed51770662e65d9d38a8a761fa84d8c81b2469154df742b94e1f6f287",
+            "merge_commit_oid": "e3192a13aaef4a57007cc4a7cd01cfa9c29cc068",
+            "merged_at": "2024-02-03T09:05:59Z",
+            "pr_number": 2140,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/command.addHelpOption.test.js",
+              "tests/command.chain.test.js",
+              "tests/command.copySettings.test.js",
+              "tests/command.executableSubcommand.signals.test.js",
+              "tests/command.positionalOptions.test.js",
+              "tests/command.registerClash.test.js",
+              "tests/commander.configureCommand.test.js",
+              "tests/fixtures-extensions/pm.js",
+              "tests/fixtures/inspect.js",
+              "tests/fixtures/pm",
+              "tests/fixtures/pm-cache.js",
+              "tests/fixtures/pm-fail.js",
+              "tests/fixtures/pm-terminate.js",
+              "tests/options.registerClash.test.js",
+              "tests/program.test.js",
+              "tests/ts-imports.test.ts"
+            ]
+          },
+          {
+            "base_oid": "f7b84757065d6dda0a128f80405e4d8dc218edd7",
+            "changed_nonblank_loc": 97,
+            "code_files": [
+              "lib/command.js",
+              "typings/index.d.ts"
+            ],
+            "impl_patch_blake3": "b113b9371a17bae8a342709701e566e3fbc1fa8c157d84d167ba56418efdb20d",
+            "merge_commit_oid": "b9ca39062455d25b564269e832372c87a6569f8a",
+            "merged_at": "2024-04-07T00:28:03Z",
+            "pr_number": 2164,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/command.parse.test.js"
+            ]
+          },
+          {
+            "base_oid": "00af6030686912a9101f18974d7d0189c42e2f3e",
+            "changed_nonblank_loc": 281,
+            "code_files": [
+              "examples/help-groups.js",
+              "lib/command.js",
+              "lib/help.js",
+              "lib/option.js"
+            ],
+            "impl_patch_blake3": "ad3417e5a1c69787fb3cd8eb090dc6aa4af5fb848c506b933e98487419d82f18",
+            "merge_commit_oid": "c324ea3d70e00d8cff6d14edde4366af1ed3b7c3",
+            "merged_at": "2025-05-08T23:43:40Z",
+            "pr_number": 2328,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/command.chain.test.js",
+              "tests/command.helpOption.test.js",
+              "tests/helpGroup.test.js",
+              "tests/option.chain.test.js"
+            ]
+          },
+          {
+            "base_oid": "395cf7145fe28122f5a69026b310e02df114f907",
+            "changed_nonblank_loc": 4,
+            "code_files": [
+              "lib/command.js"
+            ],
+            "impl_patch_blake3": "1d326fff3b298d229ceca20dbafbc3d2ae43176c20f8bf8867ed6c1ff17491ed",
+            "merge_commit_oid": "2e96cd388764064fe271f7f452d0dff780355b42",
+            "merged_at": "2025-07-19T00:07:34Z",
+            "pr_number": 2384,
+            "rung": "L2_single_hunk_small",
+            "test_files": [
+              "tests/command.exitOverride.test.js"
+            ]
+          },
+          {
+            "base_oid": "2e96cd388764064fe271f7f452d0dff780355b42",
+            "changed_nonblank_loc": 35,
+            "code_files": [
+              "examples/options-negatable.js",
+              "lib/command.js"
+            ],
+            "impl_patch_blake3": "766fdc483c36889c70e9b4389743cd10d8d5c60c6318950733a7dcfa000d2668",
+            "merge_commit_oid": "63eed4aa05435575d515311bb5efaf6d88b6be84",
+            "merged_at": "2025-08-04T02:12:22Z",
+            "pr_number": 2405,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/options.bool.combo.test.js"
+            ]
+          },
+          {
+            "base_oid": "fca3bb7da891a88fc7ca8239253930be512a664f",
+            "changed_nonblank_loc": 8,
+            "code_files": [
+              "lib/command.js"
+            ],
+            "impl_patch_blake3": "ed45017babc9c94026cb505bee632788affff90a922e43b74f49c89cf35f31e5",
+            "merge_commit_oid": "130cf3a9d0dab501f295674166994b41982546a7",
+            "merged_at": "2026-09-30T00:49:32Z",
+            "pr_number": 2630,
+            "rung": "L3_multi_hunk_single_file",
+            "test_files": [
+              "tests/incrementNodeInspectorPort.test.cjs"
+            ]
+          },
+          {
+            "base_oid": "c807ce933836d0d99719bac82ee477f3d7eb4268",
+            "changed_nonblank_loc": 2,
+            "code_files": [
+              "lib/command.js"
+            ],
+            "impl_patch_blake3": "11c528b2d12d29bfa54225427fa05f19821dfc3a0ce3e1271d1c463ce8f561a7",
+            "merge_commit_oid": "1536d5bb9da38d1d94926aedfa31c8ece1f7dce5",
+            "merged_at": "2026-10-19T21:30:54Z",
+            "pr_number": 2653,
+            "rung": "L0_L1_single_statement",
+            "test_files": [
+              "tests/options.optsWithGlobals.test.js"
+            ]
+          }
+        ],
+        "repo": "tj/commander.js",
+        "stratum": "S3_ts_js"
+      },
+      {
+        "beachhead_module": "lib/response.js",
+        "language": "ts_js",
+        "pr_count": 9,
+        "prs": [
+          {
+            "base_oid": "a1fa90fcea7d8e844e1c9938ad095d62669c3abd",
+            "changed_nonblank_loc": 2,
+            "code_files": [
+              "lib/response.js"
+            ],
+            "impl_patch_blake3": "d56e37041e3aaff49a8f97749278df60f524bf7541cc13ae565039582f6f4793",
+            "merge_commit_oid": "116f69a4d11f580d098df0005e1ab3cadb5b5195",
+            "merged_at": "2024-03-20T22:10:22Z",
+            "pr_number": 5555,
+            "rung": "L0_L1_single_statement",
+            "test_files": [
+              "test/res.location.js"
+            ]
+          },
+          {
+            "base_oid": "b11122be85377375465b2aa103da43301e56f128",
+            "changed_nonblank_loc": 13,
+            "code_files": [
+              "lib/application.js",
+              "lib/response.js"
+            ],
+            "impl_patch_blake3": "0caaaf90caa4ff70c1d04ae1362e2f7f7433821db87ae8578d6f72365b9911eb",
+            "merge_commit_oid": "246f6f5aeebad1b9d6a0ea08cd96d3fe19f8f23c",
+            "merged_at": "2025-01-08T15:56:16Z",
+            "pr_number": 6091,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "test/res.cookie.js"
+            ]
+          },
+          {
+            "base_oid": "6ed3439584b6bc77b0f1156f8797700df063fa63",
+            "changed_nonblank_loc": 19,
+            "code_files": [
+              "lib/response.js"
+            ],
+            "impl_patch_blake3": "b6b7847cd3ea09a6f360e9721fecfdce8081451e71996dce06287a500dbe0d09",
+            "merge_commit_oid": "caa4f68ee8d32474676fa29cc2086dcc1d62208b",
+            "merged_at": "2025-02-14T16:20:53Z",
+            "pr_number": 4885,
+            "rung": "L3_multi_hunk_single_file",
+            "test_files": [
+              "test/res.links.js"
+            ]
+          },
+          {
+            "base_oid": "a039e4917501f20fb8db7ac342afa1742786832e",
+            "changed_nonblank_loc": 2,
+            "code_files": [
+              "lib/response.js",
+              "lib/utils.js"
+            ],
+            "impl_patch_blake3": "30fcfdeda98e357463f70a3783983add3ddf7de89a00caeecba0c02e830a2ceb",
+            "merge_commit_oid": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+            "merged_at": "2025-06-28T01:10:36Z",
+            "pr_number": 6525,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "test/express.json.js",
+              "test/express.raw.js",
+              "test/express.static.js",
+              "test/express.text.js",
+              "test/express.urlencoded.js",
+              "test/res.attachment.js",
+              "test/res.download.js",
+              "test/res.send.js",
+              "test/res.sendFile.js",
+              "test/support/utils.js",
+              "test/utils.js"
+            ]
+          },
+          {
+            "base_oid": "2cd372e34cd6613f4d00836c2ee122f28bddfcb3",
+            "changed_nonblank_loc": 3,
+            "code_files": [
+              "lib/response.js"
+            ],
+            "impl_patch_blake3": "f3c664dcb3b780f575ab95b5e685d7e201e4959554c4efc95d7adbb7709bec1f",
+            "merge_commit_oid": "9a3f7ff4120d7920a2d13809ff5ae78648c8a3d6",
+            "merged_at": "2026-01-16T15:29:01Z",
+            "pr_number": 5167,
+            "rung": "L2_single_hunk_small",
+            "test_files": [
+              "test/res.redirect.js"
+            ]
+          },
+          {
+            "base_oid": "b3004cb8c825321279efa48d6ad115d91a6c1b83",
+            "changed_nonblank_loc": 10,
+            "code_files": [
+              "lib/response.js"
+            ],
+            "impl_patch_blake3": "7baba75dc5e02f2583cc465a6a8d09b6e751b6e413db4c9e011601e75ab1f2db",
+            "merge_commit_oid": "59e205a57a04fced6bb7b8ec0b5dec29461a9996",
+            "merged_at": "2026-06-16T02:45:22Z",
+            "pr_number": 7233,
+            "rung": "L3_multi_hunk_single_file",
+            "test_files": [
+              "test/acceptance/downloads.js",
+              "test/res.attachment.js",
+              "test/res.download.js"
+            ]
+          },
+          {
+            "base_oid": "59e205a57a04fced6bb7b8ec0b5dec29461a9996",
+            "changed_nonblank_loc": 7,
+            "code_files": [
+              "lib/response.js"
+            ],
+            "impl_patch_blake3": "6e266d84730bdebb766dfdc623a17e468aac508a3960114ed8e15e91313b1eb1",
+            "merge_commit_oid": "18e5985b8a9d5e8423db0a9121f22bdaecd5b120",
+            "merged_at": "2026-06-16T03:06:32Z",
+            "pr_number": 4893,
+            "rung": "L3_single_hunk_large",
+            "test_files": [
+              "test/res.send.js"
+            ]
+          },
+          {
+            "base_oid": "3ce6d0eb86e9d93529ff3191c6bb5db8ce6e72c8",
+            "changed_nonblank_loc": 10,
+            "code_files": [
+              "lib/response.js"
+            ],
+            "impl_patch_blake3": "ae8ae0427ea86132e7153dad59c67771b2184cb33863a231de77b5f38ba21876",
+            "merge_commit_oid": "9a34acf03cb818ff3f8bc40e44176e277a25cbb9",
+            "merged_at": "2026-09-15T17:52:27Z",
+            "pr_number": 7459,
+            "rung": "L3_multi_hunk_single_file",
+            "test_files": [
+              "test/res.send.js"
+            ]
+          },
+          {
+            "base_oid": "2717ae3cbf2bdc3f946d22ea6a4e0b5bd438b87b",
+            "changed_nonblank_loc": 2,
+            "code_files": [
+              "lib/response.js"
+            ],
+            "impl_patch_blake3": "0bd6f994e902272ac110c5f78539e6655bd4445d34547b4294e9111bbb5abc84",
+            "merge_commit_oid": "9efc29e280018dafc1f0617f3a3d28f4e463b7be",
+            "merged_at": "2026-10-06T21:19:39Z",
+            "pr_number": 7509,
+            "rung": "L0_L1_single_statement",
+            "test_files": [
+              "test/app.router.js"
+            ]
+          }
+        ],
+        "repo": "expressjs/express",
+        "stratum": "S3_ts_js"
+      },
+      {
+        "beachhead_module": "cJSON.c",
+        "language": "c",
+        "pr_count": 11,
+        "prs": [
+          {
+            "base_oid": "bee069b4e795710e44c1bc1aee72d3fe92c5e823",
+            "changed_nonblank_loc": 87,
+            "code_files": [
+              "cJSON.c"
+            ],
+            "impl_patch_blake3": "d8460c1495c647ae4201723dee44628590fb6314898c994f949c6db353297b02",
+            "merge_commit_oid": "0aea75fbda049d9ab141b4737b638744fa181919",
+            "merged_at": "2017-03-01T17:38:48Z",
+            "pr_number": 123,
+            "rung": "L3_single_hunk_large",
+            "test_files": [
+              "tests/inputs/test7.expected",
+              "tests/print_number.c",
+              "tests/print_value.c"
+            ]
+          },
+          {
+            "base_oid": "50b3c30dfa89830f8f477ce33713500740ac3b79",
+            "changed_nonblank_loc": 122,
+            "code_files": [
+              "cJSON.c",
+              "cJSON.h"
+            ],
+            "impl_patch_blake3": "bf53c30088258823bd3a33ad20347456ee8ce070179a3511af36d54f51ae1114",
+            "merge_commit_oid": "74d052520101a36c86121de9c3d700342efc8683",
+            "merged_at": "2017-04-08T12:46:23Z",
+            "pr_number": 146,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "test.c",
+              "tests/print_number.c"
+            ]
+          },
+          {
+            "base_oid": "28570ad095375ba459fc688e9c59ddbebd3881e3",
+            "changed_nonblank_loc": 50,
+            "code_files": [
+              "cJSON.c"
+            ],
+            "impl_patch_blake3": "74d81aae18b7401ded244389596936b57a3c054c17989a49260d6910a1744586",
+            "merge_commit_oid": "87fad25c2b79d90d6070cf3f303b3ca549deaf09",
+            "merged_at": "2017-04-29T17:56:58Z",
+            "pr_number": 153,
+            "rung": "L3_multi_hunk_single_file",
+            "test_files": [
+              "tests/print_number.c"
+            ]
+          },
+          {
+            "base_oid": "cc3a75dd393cf6555ac5275a91fc5f42428dd624",
+            "changed_nonblank_loc": 163,
+            "code_files": [
+              "cJSON.c",
+              "cJSON.h"
+            ],
+            "impl_patch_blake3": "1b44b3389e51e4384f2083a19d7d2c609e3ef593b838bf93cd1943233ebdcfe2",
+            "merge_commit_oid": "a1a860cd3147fe4a975cea766c2f6dc819ecb5ed",
+            "merged_at": "2017-05-01T23:27:50Z",
+            "pr_number": 158,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/misc_tests.c"
+            ]
+          },
+          {
+            "base_oid": "2a087843e4f8b6bfae57d35621e3787e0b999a21",
+            "changed_nonblank_loc": 172,
+            "code_files": [
+              "cJSON.c",
+              "cJSON.h"
+            ],
+            "impl_patch_blake3": "f516e4f1af8b6d27765297d6e6acc7367f2e571cadd8e5292502403ea92ad4c7",
+            "merge_commit_oid": "a1a1e60cb0c86e45a9beb72e05e5e5ef651478ab",
+            "merged_at": "2017-12-29T22:30:21Z",
+            "pr_number": 226,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/CMakeLists.txt",
+              "tests/cjson_add.c"
+            ]
+          },
+          {
+            "base_oid": "86234db0959e7c1533948d825335a14e0dfabad5",
+            "changed_nonblank_loc": 89,
+            "code_files": [
+              "cJSON.c",
+              "cJSON.h"
+            ],
+            "impl_patch_blake3": "335fd34b347b2bee15b6ce9873db75a73daa4d78fd5ba353bbe74d32872d1d5e",
+            "merge_commit_oid": "3550a5553d0298d251583229acf5768a045eb3b1",
+            "merged_at": "2018-09-21T17:23:32Z",
+            "pr_number": 295,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "test.c",
+              "tests/CMakeLists.txt",
+              "tests/cjson_add.c",
+              "tests/compare_tests.c",
+              "tests/misc_tests.c",
+              "tests/parse_array.c",
+              "tests/parse_examples.c",
+              "tests/parse_hex4.c",
+              "tests/parse_number.c",
+              "tests/parse_object.c",
+              "tests/parse_string.c",
+              "tests/parse_value.c",
+              "tests/parse_with_opts.c",
+              "tests/print_array.c",
+              "tests/print_number.c",
+              "tests/print_object.c",
+              "tests/print_string.c",
+              "tests/print_value.c",
+              "tests/readme_examples.c",
+              "tests/unity_setup.c"
+            ]
+          },
+          {
+            "base_oid": "2955fe5ec49a672848a323a7c943c9525d16c83f",
+            "changed_nonblank_loc": 34,
+            "code_files": [
+              "cJSON.c"
+            ],
+            "impl_patch_blake3": "3bafd1d972e756917dcee60beca7f67e49e3243a53753de3a2de8d287864f72e",
+            "merge_commit_oid": "e8077d01500279a7b45b8cd7a0ae94ea7ad5748a",
+            "merged_at": "2020-02-18T03:54:23Z",
+            "pr_number": 430,
+            "rung": "L3_multi_hunk_single_file",
+            "test_files": [
+              "tests/misc_tests.c"
+            ]
+          },
+          {
+            "base_oid": "e8077d01500279a7b45b8cd7a0ae94ea7ad5748a",
+            "changed_nonblank_loc": 34,
+            "code_files": [
+              "cJSON.c"
+            ],
+            "impl_patch_blake3": "67eea45c2cedadcc26d7dd3e58541da7e249db036b8ab4edf54609acacce38fb",
+            "merge_commit_oid": "0586a6c4379efc5ad4d9230dd7626b068337ede1",
+            "merged_at": "2020-03-16T15:08:07Z",
+            "pr_number": 446,
+            "rung": "L3_multi_hunk_single_file",
+            "test_files": [
+              "tests/misc_tests.c"
+            ]
+          },
+          {
+            "base_oid": "97cf1d84e4688d0f5c96e67848770f9a58632e03",
+            "changed_nonblank_loc": 27,
+            "code_files": [
+              "cJSON.c",
+              "cJSON.h"
+            ],
+            "impl_patch_blake3": "5dbd78eecf48b91342161127bc42ac708ba1e1329e26b8fd65b05f0f5d2d253f",
+            "merge_commit_oid": "f12cd7b701ef88f5224d2d26bbfd2614d423ff27",
+            "merged_at": "2020-04-02T11:40:04Z",
+            "pr_number": 451,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/misc_tests.c"
+            ]
+          },
+          {
+            "base_oid": "65578af8cc021f9b14264e191a5ce42c28b034e9",
+            "changed_nonblank_loc": 22,
+            "code_files": [
+              "cJSON.c",
+              "cJSON.h",
+              "cJSON_Utils.c"
+            ],
+            "impl_patch_blake3": "2613fa9b64fc3ee134ab51731ba4578adb39d06e75a8aa97d72b9db9579a394b",
+            "merge_commit_oid": "23e4fbc639cbb2ae501b45e961d343ac3a16a821",
+            "merged_at": "2020-04-02T12:09:43Z",
+            "pr_number": 454,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "tests/compare_tests.c"
+            ]
+          },
+          {
+            "base_oid": "a3f3d6c7843f3021b648623d13bc4fbca0084838",
+            "changed_nonblank_loc": 4,
+            "code_files": [
+              "cJSON.c"
+            ],
+            "impl_patch_blake3": "29f4776cb04101d0c0e09c4b0e86c4e5091342260d13bb377b1447fccbabc36f",
+            "merge_commit_oid": "b2890c8d76bbb64e710585ebc0a917196b9c67e7",
+            "merged_at": "2026-03-12T11:18:36Z",
+            "pr_number": 991,
+            "rung": "L2_single_hunk_small",
+            "test_files": [
+              "tests/misc_tests.c"
+            ]
+          }
+        ],
+        "repo": "DaveGamble/cJSON",
+        "stratum": "S4_go_c"
+      },
+      {
+        "beachhead_module": "assert/assertions.go",
+        "language": "go",
+        "pr_count": 8,
+        "prs": [
+          {
+            "base_oid": "961bfee4b1ca67db16c01bc85e6682806b99505e",
+            "changed_nonblank_loc": 56,
+            "code_files": [
+              "assert/assertions.go"
+            ],
+            "impl_patch_blake3": "1d0f44ac9ffa9c256a92ee658f353bbb7d9a2233e6e840963eb3b44adcc8a64a",
+            "merge_commit_oid": "f6cbfc0d0341bd4f04831a275adbef45a2221690",
+            "merged_at": "2020-03-14T10:17:21Z",
+            "pr_number": 844,
+            "rung": "L3_multi_hunk_single_file",
+            "test_files": [
+              "assert/assertions_test.go"
+            ]
+          },
+          {
+            "base_oid": "2fab6dffcf101c5a79fc8f3cd67a3541432db5fd",
+            "changed_nonblank_loc": 38,
+            "code_files": [
+              "assert/assertions.go"
+            ],
+            "impl_patch_blake3": "d5564137e5f4afeb91d71180b79c8c9881660e4a9c3465e3e2d8adf63a32ce39",
+            "merge_commit_oid": "66eef0ef3adb4691cdc275620c9a129f2f98935a",
+            "merged_at": "2022-06-28T11:24:53Z",
+            "pr_number": 1178,
+            "rung": "L3_multi_hunk_single_file",
+            "test_files": [
+              "assert/assertions_test.go"
+            ]
+          },
+          {
+            "base_oid": "c5fc9d6b6b21ea89be8480c0dc35e2977ab988f6",
+            "changed_nonblank_loc": 4,
+            "code_files": [
+              "assert/assertions.go"
+            ],
+            "impl_patch_blake3": "49d21d2acd0cb5993883098fb00940b79029e726033183cf1ba446cedaa03137",
+            "merge_commit_oid": "437071b948cd89bdbaaf43a41f19fbe1a0945f6f",
+            "merged_at": "2023-05-05T04:05:52Z",
+            "pr_number": 1362,
+            "rung": "L2_single_hunk_small",
+            "test_files": [
+              "assert/assertions_test.go"
+            ]
+          },
+          {
+            "base_oid": "d25ac14e7d3638f46181f355432a30f4a5801320",
+            "changed_nonblank_loc": 31,
+            "code_files": [
+              "assert/assertions.go"
+            ],
+            "impl_patch_blake3": "318f4581d83e75c3582a50ba0ceef5baf7936d0928759833c2359709bce7a17a",
+            "merge_commit_oid": "5911e38e09462765ebbe93bd7e79d761cc73d4fd",
+            "merged_at": "2024-02-14T15:22:36Z",
+            "pr_number": 1531,
+            "rung": "L3_single_hunk_large",
+            "test_files": [
+              "assert/assertions_test.go"
+            ]
+          },
+          {
+            "base_oid": "5911e38e09462765ebbe93bd7e79d761cc73d4fd",
+            "changed_nonblank_loc": 4,
+            "code_files": [
+              "assert/assertions.go"
+            ],
+            "impl_patch_blake3": "8a13b884f1ce2b7f3f3d97440b34e69f1db95abbf950a5130bc139f6fcd94c62",
+            "merge_commit_oid": "0e75f9941b5987a9ef2bd11ff8b24a4b4489e204",
+            "merged_at": "2024-02-16T15:58:12Z",
+            "pr_number": 1485,
+            "rung": "L2_single_hunk_small",
+            "test_files": [
+              "assert/assertions_test.go"
+            ]
+          },
+          {
+            "base_oid": "bb548d0473d4e1c9b7bbfd6602c7bf12f7a84dd2",
+            "changed_nonblank_loc": 3,
+            "code_files": [
+              "assert/assertions.go"
+            ],
+            "impl_patch_blake3": "78f0c7febf64b0a017235b4eccff98f2f194bd1471838fd693e5cfe811c9c32a",
+            "merge_commit_oid": "8585d8de96c15e47a41c8e40e8f1685533b75441",
+            "merged_at": "2024-03-05T09:13:30Z",
+            "pr_number": 1337,
+            "rung": "L2_single_hunk_small",
+            "test_files": [
+              "assert/assertions_test.go"
+            ]
+          },
+          {
+            "base_oid": "520d02e6270fb70b97a8dabb4835e8a26eea81b6",
+            "changed_nonblank_loc": 3,
+            "code_files": [
+              "assert/assertions.go"
+            ],
+            "impl_patch_blake3": "27dc07e901d1109f92c10c64ae59883bbdcb046754c8723c6c037709103f0c4b",
+            "merge_commit_oid": "d338e951cfe023f3805b538be4a20e0d3c5a283a",
+            "merged_at": "2025-05-08T10:40:41Z",
+            "pr_number": 1681,
+            "rung": "L2_single_hunk_small",
+            "test_files": [
+              "assert/assertions_test.go"
+            ]
+          },
+          {
+            "base_oid": "d338e951cfe023f3805b538be4a20e0d3c5a283a",
+            "changed_nonblank_loc": 154,
+            "code_files": [
+              "assert/assertion_format.go",
+              "assert/assertion_forward.go",
+              "assert/assertions.go",
+              "require/require.go",
+              "require/require_forward.go"
+            ],
+            "impl_patch_blake3": "efb7d9cbf2be6eeaf535c0afb14f131cba009fd2d2b1f95e87d5ef27c5e64b15",
+            "merge_commit_oid": "111716d6f991105fb6093a34264fe14769f719f9",
+            "merged_at": "2025-05-08T12:42:27Z",
+            "pr_number": 1729,
+            "rung": "L4_multi_file",
+            "test_files": [
+              "assert/assertions_test.go"
+            ]
+          }
+        ],
+        "repo": "stretchr/testify",
+        "stratum": "S4_go_c"
+      }
+    ],
+    "modules_count": 8,
+    "selection_rule": "Top 2 distinct-repository recurring code modules per language stratum inside Kit #19 eligible_384_prs.jsonl (zero manual filtering; zero LIFT_UNSUPPORTED exclusions)",
+    "t0_causality_rule": "Canonical structuring C_struct is extracted strictly at t0 (base_oid of PR #1 of each module) with zero access to any PR diff or future commit, and logged separately from runtime G0/G1 execution.",
+    "total_prs_n": 70
+  },
+  "track_b_multi_gear_e1_e3": {
+    "arms": [
+      "arm_gen_stateless_g4_every_arrival",
+      "arm_cascade_g0_g1_g2_g3_g4_with_crystallization"
+    ],
+    "arrival_schedule": [
+      {
+        "alpha_renamed": false,
+        "arrival_index": 1,
+        "round": 1,
+        "task_index": 1
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 2,
+        "round": 1,
+        "task_index": 2
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 3,
+        "round": 1,
+        "task_index": 3
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 4,
+        "round": 1,
+        "task_index": 4
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 5,
+        "round": 1,
+        "task_index": 5
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 6,
+        "round": 1,
+        "task_index": 6
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 7,
+        "round": 1,
+        "task_index": 7
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 8,
+        "round": 1,
+        "task_index": 8
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 9,
+        "round": 1,
+        "task_index": 9
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 10,
+        "round": 1,
+        "task_index": 10
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 11,
+        "round": 1,
+        "task_index": 11
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 12,
+        "round": 1,
+        "task_index": 12
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 13,
+        "round": 1,
+        "task_index": 13
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 14,
+        "round": 1,
+        "task_index": 14
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 15,
+        "round": 1,
+        "task_index": 15
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 16,
+        "round": 1,
+        "task_index": 16
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 17,
+        "round": 1,
+        "task_index": 17
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 18,
+        "round": 1,
+        "task_index": 18
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 19,
+        "round": 1,
+        "task_index": 19
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 20,
+        "round": 1,
+        "task_index": 20
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 21,
+        "round": 1,
+        "task_index": 21
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 22,
+        "round": 1,
+        "task_index": 22
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 23,
+        "round": 1,
+        "task_index": 23
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 24,
+        "round": 1,
+        "task_index": 24
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 25,
+        "round": 1,
+        "task_index": 25
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 26,
+        "round": 2,
+        "task_index": 11
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 27,
+        "round": 2,
+        "task_index": 22
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 28,
+        "round": 2,
+        "task_index": 5
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 29,
+        "round": 2,
+        "task_index": 2
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 30,
+        "round": 2,
+        "task_index": 1
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 31,
+        "round": 2,
+        "task_index": 1
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 32,
+        "round": 2,
+        "task_index": 24
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 33,
+        "round": 2,
+        "task_index": 1
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 34,
+        "round": 2,
+        "task_index": 2
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 35,
+        "round": 2,
+        "task_index": 1
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 36,
+        "round": 2,
+        "task_index": 3
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 37,
+        "round": 2,
+        "task_index": 5
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 38,
+        "round": 2,
+        "task_index": 8
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 39,
+        "round": 2,
+        "task_index": 23
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 40,
+        "round": 2,
+        "task_index": 1
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 41,
+        "round": 2,
+        "task_index": 6
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 42,
+        "round": 2,
+        "task_index": 8
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 43,
+        "round": 2,
+        "task_index": 6
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 44,
+        "round": 2,
+        "task_index": 8
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 45,
+        "round": 2,
+        "task_index": 6
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 46,
+        "round": 2,
+        "task_index": 6
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 47,
+        "round": 2,
+        "task_index": 14
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 48,
+        "round": 2,
+        "task_index": 1
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 49,
+        "round": 2,
+        "task_index": 7
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 50,
+        "round": 2,
+        "task_index": 2
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 51,
+        "round": 3,
+        "task_index": 1
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 52,
+        "round": 3,
+        "task_index": 6
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 53,
+        "round": 3,
+        "task_index": 1
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 54,
+        "round": 3,
+        "task_index": 1
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 55,
+        "round": 3,
+        "task_index": 4
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 56,
+        "round": 3,
+        "task_index": 7
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 57,
+        "round": 3,
+        "task_index": 8
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 58,
+        "round": 3,
+        "task_index": 19
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 59,
+        "round": 3,
+        "task_index": 8
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 60,
+        "round": 3,
+        "task_index": 2
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 61,
+        "round": 3,
+        "task_index": 9
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 62,
+        "round": 3,
+        "task_index": 12
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 63,
+        "round": 3,
+        "task_index": 7
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 64,
+        "round": 3,
+        "task_index": 7
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 65,
+        "round": 3,
+        "task_index": 22
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 66,
+        "round": 3,
+        "task_index": 8
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 67,
+        "round": 3,
+        "task_index": 21
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 68,
+        "round": 3,
+        "task_index": 2
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 69,
+        "round": 3,
+        "task_index": 1
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 70,
+        "round": 3,
+        "task_index": 3
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 71,
+        "round": 3,
+        "task_index": 14
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 72,
+        "round": 3,
+        "task_index": 3
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 73,
+        "round": 3,
+        "task_index": 9
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 74,
+        "round": 3,
+        "task_index": 10
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 75,
+        "round": 3,
+        "task_index": 1
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 76,
+        "round": 4,
+        "task_index": 3
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 77,
+        "round": 4,
+        "task_index": 3
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 78,
+        "round": 4,
+        "task_index": 3
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 79,
+        "round": 4,
+        "task_index": 2
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 80,
+        "round": 4,
+        "task_index": 4
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 81,
+        "round": 4,
+        "task_index": 12
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 82,
+        "round": 4,
+        "task_index": 4
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 83,
+        "round": 4,
+        "task_index": 3
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 84,
+        "round": 4,
+        "task_index": 1
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 85,
+        "round": 4,
+        "task_index": 14
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 86,
+        "round": 4,
+        "task_index": 1
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 87,
+        "round": 4,
+        "task_index": 1
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 88,
+        "round": 4,
+        "task_index": 1
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 89,
+        "round": 4,
+        "task_index": 17
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 90,
+        "round": 4,
+        "task_index": 5
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 91,
+        "round": 4,
+        "task_index": 4
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 92,
+        "round": 4,
+        "task_index": 2
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 93,
+        "round": 4,
+        "task_index": 3
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 94,
+        "round": 4,
+        "task_index": 7
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 95,
+        "round": 4,
+        "task_index": 2
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 96,
+        "round": 4,
+        "task_index": 10
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 97,
+        "round": 4,
+        "task_index": 5
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 98,
+        "round": 4,
+        "task_index": 17
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 99,
+        "round": 4,
+        "task_index": 15
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 100,
+        "round": 4,
+        "task_index": 4
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 101,
+        "round": 5,
+        "task_index": 14
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 102,
+        "round": 5,
+        "task_index": 4
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 103,
+        "round": 5,
+        "task_index": 15
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 104,
+        "round": 5,
+        "task_index": 3
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 105,
+        "round": 5,
+        "task_index": 20
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 106,
+        "round": 5,
+        "task_index": 6
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 107,
+        "round": 5,
+        "task_index": 22
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 108,
+        "round": 5,
+        "task_index": 2
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 109,
+        "round": 5,
+        "task_index": 1
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 110,
+        "round": 5,
+        "task_index": 1
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 111,
+        "round": 5,
+        "task_index": 5
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 112,
+        "round": 5,
+        "task_index": 5
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 113,
+        "round": 5,
+        "task_index": 22
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 114,
+        "round": 5,
+        "task_index": 7
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 115,
+        "round": 5,
+        "task_index": 11
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 116,
+        "round": 5,
+        "task_index": 2
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 117,
+        "round": 5,
+        "task_index": 8
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 118,
+        "round": 5,
+        "task_index": 6
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 119,
+        "round": 5,
+        "task_index": 1
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 120,
+        "round": 5,
+        "task_index": 13
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 121,
+        "round": 5,
+        "task_index": 6
+      },
+      {
+        "alpha_renamed": true,
+        "arrival_index": 122,
+        "round": 5,
+        "task_index": 1
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 123,
+        "round": 5,
+        "task_index": 1
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 124,
+        "round": 5,
+        "task_index": 22
+      },
+      {
+        "alpha_renamed": false,
+        "arrival_index": 125,
+        "round": 5,
+        "task_index": 1
+      }
+    ],
+    "distinct_tasks_count": 25,
+    "propositions": [
+      "E1",
+      "E3",
+      "E0"
+    ],
+    "rounds": 5,
+    "selection_rule": "All 25 live-worktree-verified, 100%-AST-mutant-killed single-statement brownfield PRs in Kit #19 eligible_384_prs.jsonl",
+    "stream_arrivals_m": 125,
+    "tasks": [
+      {
+        "impl_patch_blake3": "5f4a9e449c47bca50378d54bf24aa0341b55d17d16648c195d7519d5abc9669c",
+        "language": "ts_js",
+        "merge_commit_oid": "231790da62af0494732960c2c50d86ae9bf63ec6",
+        "merged_at": "2020-08-03T08:56:18Z",
+        "pr_number": 980,
+        "repo": "iamkun/dayjs",
+        "stratum": "S3_ts_js",
+        "target_file": "src/constant.js",
+        "task_index": 1
+      },
+      {
+        "impl_patch_blake3": "e4b3b524aecf37b346eb758eb194a57b5c159497dc7dfb9c6374927d2abdd0e7",
+        "language": "python",
+        "merge_commit_oid": "8c211a96cdbe9fe320d63d9e1ae15c5c07e179f8",
+        "merged_at": "2021-01-24T22:59:47Z",
+        "pr_number": 5681,
+        "repo": "psf/requests",
+        "stratum": "S2_python",
+        "target_file": "requests/sessions.py",
+        "task_index": 2
+      },
+      {
+        "impl_patch_blake3": "071d1a1b4aadcee94e58410152c2fb2b479ce9c28ea70388ea3895a873a328f6",
+        "language": "go",
+        "merge_commit_oid": "e209ca88af1919e710960205e887e57db33c9be0",
+        "merged_at": "2021-08-24T10:26:52Z",
+        "pr_number": 1074,
+        "repo": "stretchr/testify",
+        "stratum": "S4_go_c",
+        "target_file": "mock/mock.go",
+        "task_index": 3
+      },
+      {
+        "impl_patch_blake3": "6b114141f9223f98b13b866664dfe0760b9a22c816854cd65b797f2dbd223ef4",
+        "language": "go",
+        "merge_commit_oid": "7790bf97fd40e285913066cf65387ad281cd6c2e",
+        "merged_at": "2022-08-13T21:31:46Z",
+        "pr_number": 1771,
+        "repo": "spf13/cobra",
+        "stratum": "S4_go_c",
+        "target_file": "doc/yaml_docs.go",
+        "task_index": 4
+      },
+      {
+        "impl_patch_blake3": "085141f3b6f464ad1c4de785144a6f082c0a009344c297f947b68ef36821231f",
+        "language": "python",
+        "merge_commit_oid": "2d035d116e5e91df3b0992c494b5bc6957e57f50",
+        "merged_at": "2023-07-31T09:53:03Z",
+        "pr_number": 3067,
+        "repo": "Textualize/rich",
+        "stratum": "S2_python",
+        "target_file": "rich/highlighter.py",
+        "task_index": 5
+      },
+      {
+        "impl_patch_blake3": "3924f99d906c3946299ec83753c752ed701c9f4e926bf18fe50a0474ccfcca74",
+        "language": "go",
+        "merge_commit_oid": "ed6d4bf93b5d9b862dae35dcd605f4d609d3dd7c",
+        "merged_at": "2023-08-30T15:39:55Z",
+        "pr_number": 625,
+        "repo": "hashicorp/hcl",
+        "stratum": "S4_go_c",
+        "target_file": "ext/typeexpr/defaults.go",
+        "task_index": 6
+      },
+      {
+        "impl_patch_blake3": "c12f2f3d9d47bb0f0711d752bc5edf0f5609a481be8f2a2f69f96ac1d42af386",
+        "language": "python",
+        "merge_commit_oid": "3b5978fc5d1c121d70e83ddf59379cf36418b4ce",
+        "merged_at": "2023-12-16T20:24:03Z",
+        "pr_number": 6592,
+        "repo": "psf/requests",
+        "stratum": "S2_python",
+        "target_file": "src/requests/status_codes.py",
+        "task_index": 7
+      },
+      {
+        "impl_patch_blake3": "d56e37041e3aaff49a8f97749278df60f524bf7541cc13ae565039582f6f4793",
+        "language": "ts_js",
+        "merge_commit_oid": "116f69a4d11f580d098df0005e1ab3cadb5b5195",
+        "merged_at": "2024-03-20T22:10:22Z",
+        "pr_number": 5555,
+        "repo": "expressjs/express",
+        "stratum": "S3_ts_js",
+        "target_file": "lib/response.js",
+        "task_index": 8
+      },
+      {
+        "impl_patch_blake3": "0110f5d2f4114c604b05548d407d8d4e58aa453f8a00bbaa5019368d250c27f9",
+        "language": "go",
+        "merge_commit_oid": "8a805fa71066f3dc8d1fcb8e9fb36d580c4de3f6",
+        "merged_at": "2024-06-06T06:49:59Z",
+        "pr_number": 1429,
+        "repo": "uber-go/zap",
+        "stratum": "S4_go_c",
+        "target_file": "zapcore/level.go",
+        "task_index": 9
+      },
+      {
+        "impl_patch_blake3": "27aadf0ad79bf64e8131c37b544af7be999e62ea099bbedf1ac10c097832e4c2",
+        "language": "ts_js",
+        "merge_commit_oid": "d0e6738a66e1b65d3706aad2f9168ebb43d4f887",
+        "merged_at": "2024-07-18T11:20:41Z",
+        "pr_number": 2532,
+        "repo": "iamkun/dayjs",
+        "stratum": "S3_ts_js",
+        "target_file": "src/index.js",
+        "task_index": 10
+      },
+      {
+        "impl_patch_blake3": "95a4200f5e13de83ec0b9abe372e4093f8a8c5b50829c5707b7f3be1ea5af289",
+        "language": "python",
+        "merge_commit_oid": "7e22812f390df94809b01c93f6849901e1be0de4",
+        "merged_at": "2024-10-27T23:48:11Z",
+        "pr_number": 2971,
+        "repo": "pallets/werkzeug",
+        "stratum": "S2_python",
+        "target_file": "src/werkzeug/security.py",
+        "task_index": 11
+      },
+      {
+        "impl_patch_blake3": "8cc73ed6280616837f99f233a7f941f54bd29db533ee56a90d23be9e351c1ec3",
+        "language": "go",
+        "merge_commit_oid": "a97f9fd47b290016526c8af2dac0531fea5cd773",
+        "merged_at": "2025-02-16T18:08:14Z",
+        "pr_number": 2234,
+        "repo": "spf13/cobra",
+        "stratum": "S4_go_c",
+        "target_file": "completions.go",
+        "task_index": 12
+      },
+      {
+        "impl_patch_blake3": "5d15ebe08838b3c6cfe6a01de30c120a400f91628c0ff139aeaf49ade47509db",
+        "language": "rust",
+        "merge_commit_oid": "e69a2ea55bc9076d95caf60d79e481581f688724",
+        "merged_at": "2025-05-06T15:57:36Z",
+        "pr_number": 5987,
+        "repo": "clap-rs/clap",
+        "stratum": "S1_rust",
+        "target_file": "clap_complete/src/aot/shells/bash.rs",
+        "task_index": 13
+      },
+      {
+        "impl_patch_blake3": "b2de73c2a7f2b15f6cea5fe36f024f692b59e108ed406e44fb719562ac977062",
+        "language": "go",
+        "merge_commit_oid": "e26a1a9cea85fc85af2834b4f6420220dbaa44f0",
+        "merged_at": "2025-05-20T01:18:36Z",
+        "pr_number": 2139,
+        "repo": "urfave/cli",
+        "stratum": "S4_go_c",
+        "target_file": "template.go",
+        "task_index": 14
+      },
+      {
+        "impl_patch_blake3": "5f24b5ec3e38c18e810c1d7299db48e5b1ea9278a05a5f670e74ad7bcc1eb6c9",
+        "language": "python",
+        "merge_commit_oid": "0be2bd385064053bb75f92db317de128db729d52",
+        "merged_at": "2025-07-23T04:29:00Z",
+        "pr_number": 2972,
+        "repo": "pallets/click",
+        "stratum": "S2_python",
+        "target_file": "src/click/core.py",
+        "task_index": 15
+      },
+      {
+        "impl_patch_blake3": "154636b22e2b5f1a4656c7847449b65042dafffed9b7e1f139af17dc1bc8a558",
+        "language": "ts_js",
+        "merge_commit_oid": "1ed7173adafa0cfb3f5d48fcdf5d54fc98f15679",
+        "merged_at": "2026-01-21T11:46:14Z",
+        "pr_number": 4967,
+        "repo": "cheeriojs/cheerio",
+        "stratum": "S3_ts_js",
+        "target_file": "src/api/traversing.ts",
+        "task_index": 16
+      },
+      {
+        "impl_patch_blake3": "753f29be95c2a6087ba0857a82c33b621423d4ed41860b42237976889ed25a08",
+        "language": "ts_js",
+        "merge_commit_oid": "d76dbcd58bf6d82bba167cdc74a79d2f74dbcb97",
+        "merged_at": "2026-04-20T17:37:33Z",
+        "pr_number": 6657,
+        "repo": "fastify/fastify",
+        "stratum": "S3_ts_js",
+        "target_file": "lib/schema-controller.js",
+        "task_index": 17
+      },
+      {
+        "impl_patch_blake3": "8e014b772f67839ce1142aa7754b61cd3afaa43a0971f71e45a81db5ddbc7a82",
+        "language": "python",
+        "merge_commit_oid": "8af75907bf1140071a6a706874fcf1d73cc39c71",
+        "merged_at": "2026-07-20T15:44:58Z",
+        "pr_number": 1341,
+        "repo": "pypa/packaging",
+        "stratum": "S2_python",
+        "target_file": "src/packaging/utils.py",
+        "task_index": 18
+      },
+      {
+        "impl_patch_blake3": "122369b33b5e48f05597fcb14ce0e4795dcce4743c4248dc7effabd6cb865faf",
+        "language": "rust",
+        "merge_commit_oid": "0b83f878fc82bc1e6d939067ea298e613216118e",
+        "merged_at": "2026-08-11T13:48:12Z",
+        "pr_number": 6477,
+        "repo": "clap-rs/clap",
+        "stratum": "S1_rust",
+        "target_file": "clap_complete_nushell/src/lib.rs",
+        "task_index": 19
+      },
+      {
+        "impl_patch_blake3": "6adeb7851a1c31757be659e4c3cbda6fa3f24832999ca4f242e4348c882f239a",
+        "language": "ts_js",
+        "merge_commit_oid": "c3051e5b60c0e0e95ac0638fae342e82099fe534",
+        "merged_at": "2026-09-26T16:32:09Z",
+        "pr_number": 7001,
+        "repo": "fastify/fastify",
+        "stratum": "S3_ts_js",
+        "target_file": "lib/reply.js",
+        "task_index": 20
+      },
+      {
+        "impl_patch_blake3": "5ddf10e557721917d615491becf99a1cd080ee8c13a3172a77ee968a7e3541fc",
+        "language": "ts_js",
+        "merge_commit_oid": "7e0667611aa640a042b4bb52250b19fb676ad917",
+        "merged_at": "2026-10-01T09:32:02Z",
+        "pr_number": 7067,
+        "repo": "fastify/fastify",
+        "stratum": "S3_ts_js",
+        "target_file": "lib/reply.js",
+        "task_index": 21
+      },
+      {
+        "impl_patch_blake3": "0561894ff9f460b4a45a98eb86ab2ef7b13bda09dcffae3645a4b979e838244a",
+        "language": "c",
+        "merge_commit_oid": "c6bec04d0a2ceebbd8ff236943af52a7098c9f9d",
+        "merged_at": "2026-10-17T22:29:07Z",
+        "pr_number": 1879,
+        "repo": "lz4/lz4",
+        "stratum": "S4_go_c",
+        "target_file": "lib/lz4.c",
+        "task_index": 22
+      },
+      {
+        "impl_patch_blake3": "225d6099b36bbb2be9a196e58680aa22922a15c0423c1fdfada2660d7dd637dc",
+        "language": "ts_js",
+        "merge_commit_oid": "8f525fb5df4dc9127e524edfa48b797388a59585",
+        "merged_at": "2026-10-18T03:30:14Z",
+        "pr_number": 6367,
+        "repo": "mochajs/mocha",
+        "stratum": "S3_ts_js",
+        "target_file": "lib/nodejs/esm-utils.cjs",
+        "task_index": 23
+      },
+      {
+        "impl_patch_blake3": "11c528b2d12d29bfa54225427fa05f19821dfc3a0ce3e1271d1c463ce8f561a7",
+        "language": "ts_js",
+        "merge_commit_oid": "1536d5bb9da38d1d94926aedfa31c8ece1f7dce5",
+        "merged_at": "2026-10-19T21:30:54Z",
+        "pr_number": 2653,
+        "repo": "tj/commander.js",
+        "stratum": "S3_ts_js",
+        "target_file": "lib/command.js",
+        "task_index": 24
+      },
+      {
+        "impl_patch_blake3": "91c4270175a6b74180a8422d4ccc1c987d6f3691f0f829b802686d0634422de5",
+        "language": "rust",
+        "merge_commit_oid": "65da28ed8056bed0fafb71f40be364bee26cf29d",
+        "merged_at": "2026-11-20T01:45:20Z",
+        "pr_number": 3613,
+        "repo": "BurntSushi/ripgrep",
+        "stratum": "S1_rust",
+        "target_file": "crates/globset/src/lib.rs",
+        "task_index": 25
+      }
+    ],
+    "zipf_exponent": 0.85
+  },
+  "upstream_eligible_384_blake3": "cd701d982d9668be9bf741d72beae159cabaea196d8517553c1410f2252abcc7",
+  "upstream_eligible_384_sha256": "2bda31916cd2fbca5dd8ce54cacf6d66429d6cbcab740777aa62bf92860b61ca",
+  "upstream_kit19_commit": "fab4cf5603ffbb2ecb00ea831011c519cf447247"
+}
