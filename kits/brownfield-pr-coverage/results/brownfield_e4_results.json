@@ -1,0 +1,314 @@
+{
+  "energy_telemetry": {
+    "board_metered": true,
+    "classes_mixed_or_summed": false,
+    "est_j": null,
+    "evidence_class": "measured_j",
+    "meter_metadata": {
+      "board_metered": true,
+      "est_j_mixed": false,
+      "evidence_class": "measured_j",
+      "falsifier_6_idle_drift_flag": false,
+      "falsifier_6_idle_drift_threshold_pct": 5.0,
+      "idle_a1_pre": {
+        "rail_breakdown_w": {
+          "VDD_CPU_SOC_MSS": 28.5005,
+          "VDD_GPU": 0.0,
+          "VIN_CARRIER": 51.65,
+          "VIN_SYS_5V0": 10.4483
+        },
+        "raw_mean_w": 28.9205,
+        "sample_rate_hz": 196.4,
+        "secondary_raw_mean_w": 52.3502,
+        "secondary_trimmed_mean_w": 52.4047,
+        "shunt_samples": 199,
+        "trimmed_mean_w": 28.9135,
+        "window_s": 1.0
+      },
+      "idle_a2_post": {
+        "rail_breakdown_w": {
+          "VDD_CPU_SOC_MSS": 30.0838,
+          "VDD_GPU": 0.0,
+          "VIN_CARRIER": 48.982,
+          "VIN_SYS_5V0": 9.9411
+        },
+        "raw_mean_w": 30.1537,
+        "sample_rate_hz": 180.1,
+        "secondary_raw_mean_w": 49.2651,
+        "secondary_trimmed_mean_w": 49.2656,
+        "shunt_samples": 182,
+        "trimmed_mean_w": 30.1245,
+        "window_s": 1.0
+      },
+      "idle_drift_pct": 4.1,
+      "idle_trimmed_mean_w": 29.519,
+      "primary_rail": "VDD_CPU_SOC_MSS",
+      "primary_sensor": "TI INA3221",
+      "primary_sysfs_paths": [
+        "/sys/class/hwmon/hwmon6/in2_input",
+        "/sys/class/hwmon/hwmon6/curr2_input"
+      ],
+      "reported_j_available": false,
+      "secondary_rail": "VIN_CARRIER",
+      "secondary_sensor": "TI INA238",
+      "secondary_sysfs_path": "/sys/class/hwmon/hwmon5/power1_input",
+      "substrate_id": "jetson_agx_thor_ina3221"
+    },
+    "pkg_reported_j_iqr": null,
+    "primary_gross_measured_j_iqr": {
+      "iqr": 3.9233,
+      "max": 193.9628,
+      "median": 187.7345,
+      "min": 182.8214,
+      "n": 7,
+      "p25": 185.0449,
+      "p75": 188.9681
+    },
+    "primary_net_dynamic_measured_j_median": 6.670952,
+    "primary_net_dynamic_uj_per_pr": 17372.2715,
+    "secondary_gross_measured_j_iqr": {
+      "iqr": 4.5829,
+      "max": 341.4171,
+      "median": 331.7865,
+      "min": 327.2847,
+      "n": 7,
+      "p25": 330.8019,
+      "p75": 335.3848
+    },
+    "wall_ms_per_384_sweep_iqr": {
+      "iqr": 80.0889,
+      "max": 6391.8701,
+      "median": 6133.7968,
+      "min": 6060.9078,
+      "n": 7,
+      "p25": 6086.8134,
+      "p75": 6166.9024
+    }
+  },
+  "falsifier_verdicts": {
+    "determinism_ci95_upper": 0.3481636551311609,
+    "determinism_divergent_runs": 0,
+    "false_positive_broken_commits_admitted": 0,
+    "lift_unsupported_prs_excluded": 0,
+    "oq6_disproved_for_unstructured_brownfield": true,
+    "oq6_structured_81_7_pct_applicable_to_unstructured_brownfield": false,
+    "rfu_f2_60_80_pct_met_without_upfront_structuring": false,
+    "sap_f10_unstructured_brownfield_below_60_pct": true
+  },
+  "host": {
+    "cc_version": "GCC 13.3.0",
+    "cpu_model": "NVIDIA Jetson AGX Thor Developer Kit (14-core aarch64)",
+    "logical_cpus": 14,
+    "os_kernel": "Linux 6.8.12-1021-tegra aarch64",
+    "python_version": "3.12.3",
+    "ram_gib": 122.86,
+    "recorded_utc": "2026-12-02T05:42:23Z"
+  },
+  "itt_unfiltered_coverage_n_raw": {
+    "exclusion_ledger_counts": {
+      "ELIGIBLE": 384,
+      "EX-1_non_code_only": 2111,
+      "EX-2_broken_base_or_env": 225,
+      "EX-3_non_failing_or_env_skip": 328,
+      "EX-3_non_failing_oracle": 66,
+      "EX-3_zero_executable_spec": 1281,
+      "EX-5_mega_vendor_dump": 37
+    },
+    "g0_plus_g1_over_n_raw_wilson_ci95": {
+      "half_width95": 0.000879,
+      "hi95": 0.001988,
+      "k": 3,
+      "lo95": 0.00023,
+      "n": 4432,
+      "point": 0.000677
+    },
+    "n_raw_drawn": 4432
+  },
+  "kit_id": "kits/brownfield-pr-coverage",
+  "ladder_rung_breakdown": {
+    "L0_L1_single_statement": {
+      "g0_g1_hits": 3,
+      "n_elig": 37,
+      "share_of_sample_pct": 9.64,
+      "wilson_ci95": {
+        "half_width95": 0.092523,
+        "hi95": 0.213007,
+        "k": 3,
+        "lo95": 0.027961,
+        "n": 37,
+        "point": 0.081081
+      }
+    },
+    "L2_single_hunk_small": {
+      "g0_g1_hits": 0,
+      "n_elig": 51,
+      "share_of_sample_pct": 13.28,
+      "wilson_ci95": {
+        "half_width95": 0.035023,
+        "hi95": 0.070047,
+        "k": 0,
+        "lo95": 0.0,
+        "n": 51,
+        "point": 0.0
+      }
+    },
+    "L3_multi_hunk_single_file": {
+      "g0_g1_hits": 0,
+      "n_elig": 120,
+      "share_of_sample_pct": 31.25,
+      "wilson_ci95": {
+        "half_width95": 0.01551,
+        "hi95": 0.031019,
+        "k": 0,
+        "lo95": 0.0,
+        "n": 120,
+        "point": 0.0
+      }
+    },
+    "L3_single_hunk_large": {
+      "g0_g1_hits": 0,
+      "n_elig": 46,
+      "share_of_sample_pct": 11.98,
+      "wilson_ci95": {
+        "half_width95": 0.038537,
+        "hi95": 0.077074,
+        "k": 0,
+        "lo95": 0.0,
+        "n": 46,
+        "point": 0.0
+      }
+    },
+    "L4_multi_file": {
+      "g0_g1_hits": 0,
+      "n_elig": 130,
+      "share_of_sample_pct": 33.85,
+      "wilson_ci95": {
+        "half_width95": 0.014351,
+        "hi95": 0.028702,
+        "k": 0,
+        "lo95": 0.0,
+        "n": 130,
+        "point": 0.0
+      }
+    }
+  },
+  "license": "Apache-2.0",
+  "mode": "standard",
+  "precommitment": {
+    "eligible_384_blake3": "cd701d982d9668be9bf741d72beae159cabaea196d8517553c1410f2252abcc7",
+    "manifest_blake3": "2fd0ede5ea53a92459a883a4c108b6b1700a072be077a36d962e97d8bc59b5ba",
+    "manifest_sha256": "a000a1ec6c31f75a4006aabf62a2fb6a323529c477d4d09ab7316865a76cdd54",
+    "prs_per_repo": 12,
+    "repositories_total": 32,
+    "strata_total": 4
+  },
+  "primary_coverage_n384": {
+    "central_basis_final_crystals": 23,
+    "g0_only": {
+      "half_width95": 0.004952,
+      "hi95": 0.009905,
+      "k": 0,
+      "lo95": 0.0,
+      "n": 384,
+      "point": 0.0
+    },
+    "g0_plus_g1_combined": {
+      "half_width95": 0.010027,
+      "hi95": 0.022715,
+      "k": 3,
+      "lo95": 0.00266,
+      "n": 384,
+      "point": 0.007812
+    },
+    "g1_only": {
+      "half_width95": 0.010027,
+      "hi95": 0.022715,
+      "k": 3,
+      "lo95": 0.00266,
+      "n": 384,
+      "point": 0.007812
+    },
+    "isolated_basis_total_hits": 3,
+    "isolated_per_repo_basis_g0_hits": 0,
+    "shared_central_basis_g0_hits": 0
+  },
+  "protocol_id": "E4-BROWNFIELD-G0G1-v1",
+  "provenance_tier": "Signed Provenance \u00b7 Self-Checked",
+  "schema": "openie.brownfield_pr_coverage.results.v1",
+  "stratum_breakdown": {
+    "S1_rust": {
+      "g0_g1_hits": 0,
+      "g0_hits": 0,
+      "g1_hits": 0,
+      "n_elig": 96,
+      "wilson_ci95": {
+        "half_width95": 0.019238,
+        "hi95": 0.038476,
+        "k": 0,
+        "lo95": 0.0,
+        "n": 96,
+        "point": 0.0
+      }
+    },
+    "S2_python": {
+      "g0_g1_hits": 1,
+      "g0_hits": 0,
+      "g1_hits": 1,
+      "n_elig": 96,
+      "wilson_ci95": {
+        "half_width95": 0.027413,
+        "hi95": 0.056666,
+        "k": 1,
+        "lo95": 0.001841,
+        "n": 96,
+        "point": 0.010417
+      }
+    },
+    "S3_ts_js": {
+      "g0_g1_hits": 1,
+      "g0_hits": 0,
+      "g1_hits": 1,
+      "n_elig": 96,
+      "wilson_ci95": {
+        "half_width95": 0.027413,
+        "hi95": 0.056666,
+        "k": 1,
+        "lo95": 0.001841,
+        "n": 96,
+        "point": 0.010417
+      }
+    },
+    "S4_go_c": {
+      "g0_g1_hits": 1,
+      "g0_hits": 0,
+      "g1_hits": 1,
+      "n_elig": 96,
+      "wilson_ci95": {
+        "half_width95": 0.027413,
+        "hi95": 0.056666,
+        "k": 1,
+        "lo95": 0.001841,
+        "n": 96,
+        "point": 0.010417
+      }
+    }
+  },
+  "temporal_progression": {
+    "pr_1_cold_repo_entry": {
+      "half_width95": 0.075952,
+      "hi95": 0.157443,
+      "k": 1,
+      "lo95": 0.005538,
+      "n": 32,
+      "point": 0.03125
+    },
+    "pr_2_to_12_chronological": {
+      "half_width95": 0.009459,
+      "hi95": 0.020477,
+      "k": 2,
+      "lo95": 0.00156,
+      "n": 352,
+      "point": 0.005682
+    }
+  }
+}

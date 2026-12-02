@@ -1,0 +1,68 @@
+{
+  "body": {
+    "domain_context": "openie.kit.brownfield_pr_coverage.receipt.v1",
+    "issued_utc": "2026-12-02T05:42:23Z",
+    "kit_id": "kits/brownfield-pr-coverage",
+    "payload": {
+      "divergent_runs": 0,
+      "eligible_384_blake3": "cd701d982d9668be9bf741d72beae159cabaea196d8517553c1410f2252abcc7",
+      "energy_evidence_class": "measured_j",
+      "energy_summary": {
+        "board_metered": true,
+        "evidence_class": "measured_j",
+        "pkg_reported_j_iqr": null,
+        "primary_gross_measured_j_iqr": {
+          "iqr": 3.9233,
+          "max": 193.9628,
+          "median": 187.7345,
+          "min": 182.8214,
+          "n": 7,
+          "p25": 185.0449,
+          "p75": 188.9681
+        },
+        "primary_net_dynamic_measured_j_median": 6.670952,
+        "wall_ms_per_384_sweep_iqr": {
+          "iqr": 80.0889,
+          "max": 6391.8701,
+          "median": 6133.7968,
+          "min": 6060.9078,
+          "n": 7,
+          "p25": 6086.8134,
+          "p75": 6166.9024
+        }
+      },
+      "false_positive_admissions": 0,
+      "g0_hits": 0,
+      "g0_plus_g1_hits": 3,
+      "g0_plus_g1_wilson_ci95": {
+        "half_width95": 0.010027,
+        "hi95": 0.022715,
+        "k": 3,
+        "lo95": 0.00266,
+        "n": 384,
+        "point": 0.007812
+      },
+      "g1_hits": 3,
+      "itt_raw_wilson_ci95": {
+        "half_width95": 0.000879,
+        "hi95": 0.001988,
+        "k": 3,
+        "lo95": 0.00023,
+        "n": 4432,
+        "point": 0.000677
+      },
+      "manifest_sha256": "a000a1ec6c31f75a4006aabf62a2fb6a323529c477d4d09ab7316865a76cdd54",
+      "n_elig": 384,
+      "n_raw": 4432,
+      "protocol_id": "E4-BROWNFIELD-G0G1-v1",
+      "results_blake3": "e91b6238fc8ce02d29bde2e9144673006f7367563553c780fe42cb6b7d0e3908",
+      "substrate_id": "jetson_agx_thor_ina3221"
+    },
+    "provenance_tier": "Signed Provenance \u00b7 Self-Checked",
+    "schema": "openie.signed_provenance_receipt.v1",
+    "self_attested_not_third_party_verified": true
+  },
+  "body_blake3": "7ce368cf50229b7059ae1f22414a31b16ebf308d0e145a4632ef691d762d26ae",
+  "ed25519_public_key_hex": "4e356f4d2c6dc7963fb1cc841ae37e6f37b293a323d4bf779c8e16583e71b8e1",
+  "ed25519_signature_hex": "372cd4106d72f376948c6d8734978cdcc94047ac617b49315cf04fb58f877136089331aad2b90cf36211143ff1535dda2467d124108e7f819eff4dd1e9c2710a"
+}
